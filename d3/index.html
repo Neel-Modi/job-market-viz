@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>The Changing Job Market</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="d3.min.js"></script>
+</head>
+<body>
+    <div class="header">
+        <h2>The Changing Job Market</h2>
+        <p>DS 330 Final Project - Mannat Sadana and Neel Modi. Data: BLS Employment Projections and Skills Data, 2025-35.</p>
+    </div>
+
+    <!-- search, filters, reset -->
+    <div class="controls">
+        <label for="searchBox">Find an occupation:</label>
+        <input id="searchBox" list="occList" placeholder="type a job title">
+        <datalist id="occList"></datalist>
+
+        <label for="wageSlider">Median wage at least:</label>
+        <input id="wageSlider" type="range" min="0" max="200000" step="5000" value="0">
+        <span id="wageValue">$0</span>
+
+        <label for="growthSelect">Growth:</label>
+        <select id="growthSelect">
+            <option value="all">All</option>
+            <option value="up">Growing</option>
+            <option value="down">Shrinking</option>
+        </select>
+
+        <label for="eduSelect">Entry education:</label>
+        <select id="eduSelect">
+            <option value="0">All</option>
+        </select>
+
+        <button id="resetButton">Reset</button>
+        <span id="countText"></span>
+    </div>
+
+    <div class="row">
+        <!-- treemap: size = openings, color = growth -->
+        <div class="chartBox">
+            <h4 id="treemapTitle">Job openings per year by occupation group</h4>
+            <p class="hint">Box size is yearly openings. Color is projected growth. Click a group to open it, then click an occupation.
+                <button id="backButton">Back to all groups</button></p>
+            <svg id="svgTreemap" width="690" height="430"></svg>
+            <svg id="svgGrowthLegend" width="690" height="34"></svg>
+        </div>
+
+        <!-- bubble chart: wage vs growth -->
+        <div class="chartBox">
+            <h4>Pay vs. projected growth</h4>
+            <p class="hint">Each bubble is an occupation. Bubble size is yearly openings. Color is the education usually needed to start.</p>
+            <svg id="svgBubbles" width="690" height="430"></svg>
+            <svg id="svgEduLegend" width="690" height="34"></svg>
+        </div>
+    </div>
+
+    <div class="row">
+        <!-- skills heatmap -->
+        <div class="chartBox">
+            <h4 id="heatmapTitle">Skill scores by occupation group</h4>
+            <p class="hint">Darker means the skill matters more (BLS skill score, 1 to 5). Click a skill name to sort the rows by it.</p>
+            <svg id="svgHeatmap" width="1000" height="670"></svg>
+        </div>
+
+        <!-- details for whatever is selected -->
+        <div class="chartBox" id="panel">
+            <h4 id="panelTitle">Details</h4>
+            <div id="panelBody"></div>
+            <svg id="svgTopSkills" width="350" height="150"></svg>
+            <div id="similarBox"></div>
+        </div>
+    </div>
+
+    <div id="tooltip"></div>
+
+    <script src="treemap.js"></script>
+    <script src="bubbles.js"></script>
+    <script src="heatmap.js"></script>
+    <script src="panel.js"></script>
+    <!-- main.js loads the csv files and calls the draw functions, so it goes last -->
+    <script src="main.js"></script>
+</body>
+</html>

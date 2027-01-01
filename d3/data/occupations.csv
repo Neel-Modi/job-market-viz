@@ -1,0 +1,832 @@
+code,title,group_code,group,emp_2025,emp_2035,change_jobs,change_pct,openings,median_wage,education,edu_rank
+11-1011,Chief executives,11,Management,291600,300900,9300,3.2,19100,213990.0,Bachelor's degree,6
+11-1021,General and operations managers,11,Management,3599000,3780300,181300,5.0,285000,105770.0,Bachelor's degree,6
+11-2011,Advertising and promotions managers,11,Management,33200,31900,-1200,-3.7,2300,133660.0,Bachelor's degree,6
+11-2021,Marketing managers,11,Management,421600,450800,29100,6.9,34000,166790.0,Bachelor's degree,6
+11-2022,Sales managers,11,Management,650100,679100,29000,4.5,47300,148270.0,Bachelor's degree,6
+11-2032,Public relations managers,11,Management,80800,85400,4600,5.7,6100,146910.0,Bachelor's degree,6
+11-2033,Fundraising managers,11,Management,48800,51400,2600,5.4,3700,125470.0,Bachelor's degree,6
+11-3012,Administrative services managers,11,Management,279000,293300,14400,5.2,22000,114130.0,Bachelor's degree,6
+11-3013,Facilities managers,11,Management,165900,173500,7600,4.6,14200,106660.0,Bachelor's degree,6
+11-3021,Computer and information systems managers,11,Management,685800,793900,108100,15.8,53500,175140.0,Bachelor's degree,6
+11-3031,Financial managers,11,Management,879700,964600,84900,9.7,65600,166570.0,Bachelor's degree,6
+11-3051,Industrial production managers,11,Management,252100,258600,6500,2.6,17000,126060.0,Bachelor's degree,6
+11-3061,Purchasing managers,11,Management,88300,91800,3500,4.0,6400,148080.0,Bachelor's degree,6
+11-3071,"Transportation, storage, and distribution managers",11,Management,228100,242100,14000,6.1,18300,107230.0,High school diploma or equivalent,2
+11-3111,Compensation and benefits managers,11,Management,23700,24000,300,1.1,1600,149230.0,Bachelor's degree,6
+11-3121,Human resources managers,11,Management,224900,237400,12500,5.5,16800,149280.0,Bachelor's degree,6
+11-3131,Training and development managers,11,Management,50200,53500,3200,6.4,4100,133000.0,Bachelor's degree,6
+11-9013,"Farmers, ranchers, and other agricultural managers",11,Management,788700,762200,-26500,-3.4,70800,89900.0,High school diploma or equivalent,2
+11-9021,Construction managers,11,Management,609100,664300,55200,9.1,49700,114990.0,Bachelor's degree,6
+11-9031,"Education and childcare administrators, preschool and daycare",11,Management,91900,89000,-2900,-3.1,5200,59300.0,Bachelor's degree,6
+11-9032,"Education administrators, kindergarten through secondary",11,Management,343800,342700,-1200,-0.3,20600,105870.0,Master's degree,7
+11-9033,"Education administrators, postsecondary",11,Management,231800,235900,4100,1.8,14500,104590.0,Master's degree,7
+11-9039,"Education administrators, all other",11,Management,62000,63000,1000,1.6,3900,95200.0,Bachelor's degree,6
+11-9041,Architectural and engineering managers,11,Management,220900,233100,12200,5.5,14900,171270.0,Bachelor's degree,6
+11-9051,Food service managers,11,Management,344300,364200,19900,5.8,38800,69390.0,High school diploma or equivalent,2
+11-9071,Gambling managers,11,Management,5600,5800,200,3.6,600,93220.0,High school diploma or equivalent,2
+11-9072,"Entertainment and recreation managers, except gambling",11,Management,43900,46500,2700,6.0,5100,79520.0,Bachelor's degree,6
+11-9081,Lodging managers,11,Management,54800,56900,2100,3.8,5500,69250.0,High school diploma or equivalent,2
+11-9111,Medical and health services managers,11,Management,640400,795500,155100,24.2,62300,123860.0,Bachelor's degree,6
+11-9121,Natural sciences managers,11,Management,112200,121500,9200,8.2,9200,167220.0,Bachelor's degree,6
+11-9131,Postmasters and mail superintendents,11,Management,13300,13200,0,-0.3,900,96660.0,High school diploma or equivalent,2
+11-9141,"Property, real estate, and community association managers",11,Management,460400,477600,17100,3.7,36900,69990.0,High school diploma or equivalent,2
+11-9151,Social and community service managers,11,Management,231000,247700,16600,7.2,18500,80390.0,Bachelor's degree,6
+11-9161,Emergency management directors,11,Management,14000,14500,500,3.9,1100,93330.0,Bachelor's degree,6
+11-9171,Funeral home managers,11,Management,34800,36200,1400,4.1,2600,78790.0,Associate's degree,5
+11-9179,"Personal service managers, all other",11,Management,25500,27100,1600,6.2,2000,69770.0,High school diploma or equivalent,2
+11-9199,"Managers, all other",11,Management,1338800,1404400,65600,4.9,100900,141900.0,Bachelor's degree,6
+13-1011,"Agents and business managers of artists, performers, and athletes",13,Business and financial operations,26900,29500,2600,9.7,2400,82890.0,Bachelor's degree,6
+13-1020,Buyers and purchasing agents,13,Business and financial operations,516100,547000,30800,6.0,47200,77710.0,Bachelor's degree,6
+13-1031,"Claims adjusters, examiners, and investigators",13,Business and financial operations,376100,355500,-20600,-5.5,20900,78000.0,High school diploma or equivalent,2
+13-1032,"Insurance appraisers, auto damage",13,Business and financial operations,13500,12400,-1200,-8.7,700,78240.0,Postsecondary nondegree award,4
+13-1041,Compliance officers,13,Business and financial operations,436400,453100,16700,3.8,32700,80730.0,Bachelor's degree,6
+13-1051,Cost estimators,13,Business and financial operations,226400,219500,-6900,-3.1,17600,78740.0,Bachelor's degree,6
+13-1071,Human resources specialists,13,Business and financial operations,939700,999700,60100,6.4,73700,75940.0,Bachelor's degree,6
+13-1074,Farm labor contractors,13,Business and financial operations,1900,2000,100,7.4,100,58460.0,No formal educational credential,1
+13-1075,Labor relations specialists,13,Business and financial operations,66300,67700,1400,2.1,4800,95420.0,Bachelor's degree,6
+13-1081,Logisticians,13,Business and financial operations,255100,300000,44900,17.6,26600,82320.0,Bachelor's degree,6
+13-1082,Project management specialists,13,Business and financial operations,1094300,1167400,73200,6.7,76500,102320.0,Bachelor's degree,6
+13-1111,Management analysts,13,Business and financial operations,1077100,1186300,109200,10.1,94100,101860.0,Bachelor's degree,6
+13-1121,"Meeting, convention, and event planners",13,Business and financial operations,172100,182100,10000,5.8,16800,61160.0,Bachelor's degree,6
+13-1131,Fundraisers,13,Business and financial operations,140900,148700,7800,5.5,10000,72550.0,Bachelor's degree,6
+13-1141,"Compensation, benefits, and job analysis specialists",13,Business and financial operations,118100,125200,7100,6.0,9000,78210.0,Bachelor's degree,6
+13-1151,Training and development specialists,13,Business and financial operations,472500,523700,51100,10.8,46000,69280.0,Bachelor's degree,6
+13-1161,Market research analysts and marketing specialists,13,Business and financial operations,952700,1019000,66300,7.0,82000,78760.0,Bachelor's degree,6
+13-1199,"Business operations specialists, all other",13,Business and financial operations,1157600,1202300,44700,3.9,98700,83050.0,Bachelor's degree,6
+13-2011,Accountants and auditors,13,Business and financial operations,1595200,1674600,79400,5.0,115300,83680.0,Bachelor's degree,6
+13-2020,Property appraisers and assessors,13,Business and financial operations,68400,70700,2400,3.5,5200,67960.0,Bachelor's degree,6
+13-2031,Budget analysts,13,Business and financial operations,50400,51300,1000,1.9,2900,91640.0,Bachelor's degree,6
+13-2041,Credit analysts,13,Business and financial operations,64700,61900,-2800,-4.3,3100,83510.0,Bachelor's degree,6
+13-2051,Financial and investment analysts,13,Business and financial operations,377200,404300,27100,7.2,24700,102740.0,Bachelor's degree,6
+13-2052,Personal financial advisors,13,Business and financial operations,299400,303500,4100,1.4,17100,105070.0,Bachelor's degree,6
+13-2053,Insurance underwriters,13,Business and financial operations,125600,120800,-4800,-3.8,6800,81370.0,Bachelor's degree,6
+13-2054,Financial risk specialists,13,Business and financial operations,66000,70800,4900,7.4,4800,117330.0,Bachelor's degree,6
+13-2061,Financial examiners,13,Business and financial operations,70000,76500,6500,9.3,4500,94160.0,Bachelor's degree,6
+13-2071,Credit counselors,13,Business and financial operations,31200,32300,1000,3.3,2000,52230.0,Bachelor's degree,6
+13-2072,Loan officers,13,Business and financial operations,283000,286000,3100,1.1,17100,76690.0,Bachelor's degree,6
+13-2081,"Tax examiners and collectors, and revenue agents",13,Business and financial operations,60100,59500,-600,-1.0,4400,62370.0,Bachelor's degree,6
+13-2082,Tax preparers,13,Business and financial operations,95800,100300,4500,4.7,9400,54920.0,High school diploma or equivalent,2
+13-2099,"Financial specialists, all other",13,Business and financial operations,137800,143400,5600,4.1,9400,81100.0,Bachelor's degree,6
+15-1211,Computer systems analysts,15,Computer and mathematical,544400,587200,42900,7.9,32900,105850.0,Bachelor's degree,6
+15-1212,Information security analysts,15,Computer and mathematical,192900,233400,40600,21.0,14100,129180.0,Bachelor's degree,6
+15-1221,Computer and information research scientists,15,Computer and mathematical,38600,47000,8400,21.8,2900,140300.0,Master's degree,7
+15-1231,Computer network support specialists,15,Computer and mathematical,152500,154400,1900,1.2,9000,76220.0,Associate's degree,5
+15-1232,Computer user support specialists,15,Computer and mathematical,750600,724400,-26200,-3.5,39700,61860.0,"Some college, no degree",3
+15-1241,Computer network architects,15,Computer and mathematical,181800,195800,14100,7.7,9600,134050.0,Bachelor's degree,6
+15-1242,Database administrators,15,Computer and mathematical,75000,74900,-100,-0.1,3300,104620.0,Bachelor's degree,6
+15-1243,Database architects,15,Computer and mathematical,69500,76000,6500,9.4,3900,139500.0,Bachelor's degree,6
+15-1244,Network and computer systems administrators,15,Computer and mathematical,323600,310400,-13200,-4.1,13400,99130.0,Bachelor's degree,6
+15-1251,Computer programmers,15,Computer and mathematical,110800,102700,-8100,-7.3,4400,100390.0,Bachelor's degree,6
+15-1252,Software developers,15,Computer and mathematical,1717800,1892600,174700,10.2,95300,135980.0,Bachelor's degree,6
+15-1253,Software quality assurance analysts and testers,15,Computer and mathematical,187600,198200,10600,5.7,10700,104300.0,Bachelor's degree,6
+15-1254,Web developers,15,Computer and mathematical,87400,90600,3300,3.8,5300,92650.0,Bachelor's degree,6
+15-1255,Web and digital interface designers,15,Computer and mathematical,132700,140800,8000,6.0,8300,104000.0,Bachelor's degree,6
+15-1299,"Computer occupations, all other",15,Computer and mathematical,471200,495300,24200,5.1,27000,116580.0,Bachelor's degree,6
+15-2011,Actuaries,15,Computer and mathematical,31200,34100,2900,9.2,1500,130000.0,Bachelor's degree,6
+15-2021,Mathematicians,15,Computer and mathematical,2200,2200,0,0.6,100,126710.0,Master's degree,7
+15-2031,Operations research analysts,15,Computer and mathematical,113100,126600,13500,11.9,7500,88940.0,Bachelor's degree,6
+15-2041,Statisticians,15,Computer and mathematical,31300,34700,3400,11.0,1900,105650.0,Master's degree,7
+15-2051,Data scientists,15,Computer and mathematical,275600,371000,95400,34.6,24800,120230.0,Bachelor's degree,6
+15-2099,"Mathematical science occupations, all other",15,Computer and mathematical,4000,4200,300,7.1,200,81490.0,Bachelor's degree,6
+17-1011,"Architects, except landscape and naval",17,Architecture and engineering,124600,129900,5300,4.3,6900,99280.0,Bachelor's degree,6
+17-1012,Landscape architects,17,Architecture and engineering,23500,24500,1000,4.4,1700,79870.0,Bachelor's degree,6
+17-1021,Cartographers and photogrammetrists,17,Architecture and engineering,14700,15700,1100,7.4,900,81390.0,Bachelor's degree,6
+17-1022,Surveyors,17,Architecture and engineering,52000,55000,3000,5.8,3100,75440.0,Bachelor's degree,6
+17-2011,Aerospace engineers,17,Architecture and engineering,68700,74400,5700,8.3,3800,134960.0,Bachelor's degree,6
+17-2021,Agricultural engineers,17,Architecture and engineering,1500,1600,100,6.9,100,98590.0,Bachelor's degree,6
+17-2031,Bioengineers and biomedical engineers,17,Architecture and engineering,23800,25700,1800,7.6,1200,109370.0,Bachelor's degree,6
+17-2041,Chemical engineers,17,Architecture and engineering,21900,22900,1000,4.7,1100,125040.0,Bachelor's degree,6
+17-2051,Civil engineers,17,Architecture and engineering,380600,405100,24500,6.4,22700,100840.0,Bachelor's degree,6
+17-2061,Computer hardware engineers,17,Architecture and engineering,76100,83000,6900,9.1,4100,161740.0,Bachelor's degree,6
+17-2071,Electrical engineers,17,Architecture and engineering,199700,219500,19800,9.9,11400,120630.0,Bachelor's degree,6
+17-2072,"Electronics engineers, except computer",17,Architecture and engineering,98200,101800,3600,3.7,4900,130220.0,Bachelor's degree,6
+17-2081,Environmental engineers,17,Architecture and engineering,39100,41600,2400,6.3,2300,107110.0,Bachelor's degree,6
+17-2111,"Health and safety engineers, except mining safety engineers and inspectors",17,Architecture and engineering,22300,23500,1200,5.4,1200,115160.0,Bachelor's degree,6
+17-2112,Industrial engineers,17,Architecture and engineering,365100,410600,45400,12.4,23100,102440.0,Bachelor's degree,6
+17-2121,Marine engineers and naval architects,17,Architecture and engineering,8400,8900,600,6.7,500,112230.0,Bachelor's degree,6
+17-2131,Materials engineers,17,Architecture and engineering,23800,25600,1800,7.5,1300,112860.0,Bachelor's degree,6
+17-2141,Mechanical engineers,17,Architecture and engineering,298500,332000,33500,11.2,17800,104110.0,Bachelor's degree,6
+17-2151,"Mining and geological engineers, including mining safety engineers",17,Architecture and engineering,6200,6400,200,3.8,300,106220.0,Bachelor's degree,6
+17-2161,Nuclear engineers,17,Architecture and engineering,16600,16600,100,0.4,800,133970.0,Bachelor's degree,6
+17-2171,Petroleum engineers,17,Architecture and engineering,18500,18800,400,2.0,1000,144910.0,Bachelor's degree,6
+17-2199,"Engineers, all other",17,Architecture and engineering,166700,173000,6200,3.7,8800,122930.0,Bachelor's degree,6
+17-3011,Architectural and civil drafters,17,Architecture and engineering,104100,109500,5400,5.2,9100,66150.0,Associate's degree,5
+17-3012,Electrical and electronics drafters,17,Architecture and engineering,18900,18200,-600,-3.4,1400,76870.0,Associate's degree,5
+17-3013,Mechanical drafters,17,Architecture and engineering,42100,39600,-2500,-6.0,2900,71550.0,Associate's degree,5
+17-3019,"Drafters, all other",17,Architecture and engineering,15200,14100,-1100,-7.3,1000,63520.0,Associate's degree,5
+17-3021,Aerospace engineering and operations technologists and technicians,17,Architecture and engineering,11600,12900,1400,11.9,1100,82890.0,Associate's degree,5
+17-3022,Civil engineering technologists and technicians,17,Architecture and engineering,70900,73200,2300,3.2,6100,64950.0,Associate's degree,5
+17-3023,Electrical and electronic engineering technologists and technicians,17,Architecture and engineering,96900,99200,2300,2.4,8100,78190.0,Associate's degree,5
+17-3024,Electro-mechanical and mechatronics technologists and technicians,17,Architecture and engineering,15700,16200,400,2.6,1400,73900.0,Associate's degree,5
+17-3025,Environmental engineering technologists and technicians,17,Architecture and engineering,12500,12900,400,3.1,1100,59920.0,Associate's degree,5
+17-3026,Industrial engineering technologists and technicians,17,Architecture and engineering,76700,79000,2400,3.1,6600,66120.0,Associate's degree,5
+17-3027,Mechanical engineering technologists and technicians,17,Architecture and engineering,36900,37400,500,1.3,3100,74510.0,Associate's degree,5
+17-3028,Calibration technologists and technicians,17,Architecture and engineering,17000,17800,800,4.8,1500,67820.0,Associate's degree,5
+17-3029,"Engineering technologists and technicians, except drafters, all other",17,Architecture and engineering,62400,64100,1700,2.8,5400,78350.0,Associate's degree,5
+17-3031,Surveying and mapping technicians,17,Architecture and engineering,58800,62200,3400,5.8,6900,54240.0,High school diploma or equivalent,2
+19-1011,Animal scientists,19,"Life, physical, and social science",3400,3600,200,5.8,200,68940.0,Bachelor's degree,6
+19-1012,Food scientists and technologists,19,"Life, physical, and social science",14100,14900,900,6.2,1000,88720.0,Bachelor's degree,6
+19-1013,Soil and plant scientists,19,"Life, physical, and social science",19900,21300,1300,6.7,1400,78850.0,Bachelor's degree,6
+19-1021,Biochemists and biophysicists,19,"Life, physical, and social science",35200,39500,4300,12.3,2900,127410.0,Doctoral or professional degree,8
+19-1022,Microbiologists,19,"Life, physical, and social science",20100,21400,1300,6.2,1500,87990.0,Bachelor's degree,6
+19-1023,Zoologists and wildlife biologists,19,"Life, physical, and social science",19500,20200,700,3.6,1400,76780.0,Bachelor's degree,6
+19-1029,"Biological scientists, all other",19,"Life, physical, and social science",59600,62400,2800,4.7,4300,98920.0,Bachelor's degree,6
+19-1031,Conservation scientists,19,"Life, physical, and social science",27700,29200,1500,5.3,2100,73010.0,Bachelor's degree,6
+19-1032,Foresters,19,"Life, physical, and social science",13200,13500,300,2.2,900,76400.0,Bachelor's degree,6
+19-1041,Epidemiologists,19,"Life, physical, and social science",12800,15200,2400,18.7,800,87220.0,Master's degree,7
+19-1042,"Medical scientists, except epidemiologists",19,"Life, physical, and social science",181000,203700,22700,12.6,10500,103410.0,Doctoral or professional degree,8
+19-1099,"Life scientists, all other",19,"Life, physical, and social science",8000,8500,500,6.3,400,93750.0,Bachelor's degree,6
+19-2011,Astronomers,19,"Life, physical, and social science",2400,2600,200,7.8,100,128820.0,Doctoral or professional degree,8
+19-2012,Physicists,19,"Life, physical, and social science",23200,24800,1700,7.2,1300,172250.0,Doctoral or professional degree,8
+19-2021,Atmospheric and space scientists,19,"Life, physical, and social science",10700,10900,300,2.6,800,99070.0,Bachelor's degree,6
+19-2031,Chemists,19,"Life, physical, and social science",84900,90300,5500,6.4,5900,91240.0,Bachelor's degree,6
+19-2032,Materials scientists,19,"Life, physical, and social science",8600,9300,700,8.3,600,117790.0,Bachelor's degree,6
+19-2041,"Environmental scientists and specialists, including health",19,"Life, physical, and social science",93400,99200,5700,6.1,7300,82220.0,Bachelor's degree,6
+19-2042,"Geoscientists, except hydrologists and geographers",19,"Life, physical, and social science",25400,26700,1300,5.1,1800,101920.0,Bachelor's degree,6
+19-2043,Hydrologists,19,"Life, physical, and social science",6300,6400,100,1.5,400,96600.0,Bachelor's degree,6
+19-2099,"Physical scientists, all other",19,"Life, physical, and social science",26600,27100,600,2.1,1400,122570.0,Bachelor's degree,6
+19-3011,Economists,19,"Life, physical, and social science",18600,19500,900,4.7,1100,124720.0,Master's degree,7
+19-3022,Survey researchers,19,"Life, physical, and social science",9800,9300,-500,-4.8,600,69460.0,Master's degree,7
+19-3032,Industrial-organizational psychologists,19,"Life, physical, and social science",4000,4300,300,6.5,300,193950.0,Master's degree,7
+19-3033,Clinical and counseling psychologists,19,"Life, physical, and social science",81300,90900,9500,11.7,4100,100580.0,Doctoral or professional degree,8
+19-3034,School psychologists,19,"Life, physical, and social science",64000,64500,500,0.8,3400,95990.0,Master's degree,7
+19-3039,"Psychologists, all other",19,"Life, physical, and social science",60000,61400,1400,2.3,3500,110840.0,Master's degree,7
+19-3041,Sociologists,19,"Life, physical, and social science",2700,2800,100,3.8,200,106030.0,Master's degree,7
+19-3051,Urban and regional planners,19,"Life, physical, and social science",45800,47600,1800,3.9,3200,89320.0,Master's degree,7
+19-3091,Anthropologists and archeologists,19,"Life, physical, and social science",10200,10800,600,6.0,800,70770.0,Master's degree,7
+19-3092,Geographers,19,"Life, physical, and social science",1500,1500,0,-2.1,100,102040.0,Bachelor's degree,6
+19-3093,Historians,19,"Life, physical, and social science",3800,3900,100,3.0,300,76750.0,Master's degree,7
+19-3094,Political scientists,19,"Life, physical, and social science",6100,6000,-100,-2.0,400,142080.0,Master's degree,7
+19-3099,"Social scientists and related workers, all other",19,"Life, physical, and social science",41500,41400,-100,-0.2,2700,101110.0,Bachelor's degree,6
+19-4012,Agricultural technicians,19,"Life, physical, and social science",19500,20600,1100,5.4,2800,49630.0,Associate's degree,5
+19-4013,Food science technicians,19,"Life, physical, and social science",20800,21800,1000,4.8,3000,52130.0,Associate's degree,5
+19-4021,Biological technicians,19,"Life, physical, and social science",74400,79900,5500,7.4,9400,57510.0,Bachelor's degree,6
+19-4031,Chemical technicians,19,"Life, physical, and social science",60000,63000,3000,4.9,7600,60390.0,Associate's degree,5
+19-4042,"Environmental science and protection technicians, including health",19,"Life, physical, and social science",36400,38900,2500,6.9,5300,55090.0,Associate's degree,5
+19-4043,"Geological technicians, except hydrologic technicians",19,"Life, physical, and social science",7300,7600,300,3.6,1000,53350.0,Associate's degree,5
+19-4044,Hydrologic technicians,19,"Life, physical, and social science",3000,3000,0,-1.3,400,64790.0,Associate's degree,5
+19-4051,Nuclear technicians,19,"Life, physical, and social science",6700,6800,100,1.1,900,110240.0,Associate's degree,5
+19-4061,Social science research assistants,19,"Life, physical, and social science",38400,40400,1900,5.0,4900,61990.0,Bachelor's degree,6
+19-4071,Forest and conservation technicians,19,"Life, physical, and social science",32800,32200,-700,-2.1,3800,54560.0,Associate's degree,5
+19-4092,Forensic science technicians,19,"Life, physical, and social science",20100,22800,2700,13.3,2800,72060.0,Bachelor's degree,6
+19-4099,"Life, physical, and social science technicians, all other",19,"Life, physical, and social science",89500,93400,3900,4.4,11200,62280.0,Associate's degree,5
+19-5011,Occupational health and safety specialists,19,"Life, physical, and social science",143100,169600,26400,18.5,17100,90150.0,Bachelor's degree,6
+19-5012,Occupational health and safety technicians,19,"Life, physical, and social science",31200,37200,6100,19.4,3800,61560.0,High school diploma or equivalent,2
+21-1012,"Educational, guidance, and career counselors and advisors",21,Community and social service,389500,400900,11400,2.9,27800,64330.0,Master's degree,7
+21-1013,Marriage and family therapists,21,Community and social service,76300,86600,10300,13.5,6900,66940.0,Master's degree,7
+21-1015,Rehabilitation counselors,21,Community and social service,96900,99000,2200,2.2,8200,46850.0,Master's degree,7
+21-1018,"Substance abuse, behavioral disorder, and mental health counselors",21,Community and social service,533400,631400,98000,18.4,50500,59350.0,Master's degree,7
+21-1019,"Counselors, all other",21,Community and social service,49800,52700,2900,5.9,4300,50860.0,Master's degree,7
+21-1021,"Child, family, and school social workers",21,Community and social service,405100,422900,17800,4.4,33900,59550.0,Bachelor's degree,6
+21-1022,Healthcare social workers,21,Community and social service,194800,211300,16500,8.5,16900,67880.0,Master's degree,7
+21-1023,Mental health and substance abuse social workers,21,Community and social service,138900,153200,14300,10.3,12500,60280.0,Master's degree,7
+21-1029,"Social workers, all other",21,Community and social service,77400,79200,1800,2.3,5800,71900.0,Bachelor's degree,6
+21-1091,Health education specialists,21,Community and social service,70400,74400,3900,5.6,6900,64070.0,Bachelor's degree,6
+21-1092,Probation officers and correctional treatment specialists,21,Community and social service,93700,96500,2800,3.0,7900,66270.0,Bachelor's degree,6
+21-1093,Social and human service assistants,21,Community and social service,463400,497600,34200,7.4,48900,45930.0,High school diploma or equivalent,2
+21-1094,Community health workers,21,Community and social service,64700,72900,8200,12.7,7000,51850.0,High school diploma or equivalent,2
+21-1099,"Community and social service specialists, all other",21,Community and social service,118600,125200,6600,5.5,11600,56730.0,Bachelor's degree,6
+21-2011,Clergy,21,Community and social service,242000,247800,5700,2.4,19200,60810.0,Bachelor's degree,6
+21-2021,"Directors, religious activities and education",21,Community and social service,141900,146600,4700,3.3,13000,52100.0,Bachelor's degree,6
+21-2099,"Religious workers, all other",21,Community and social service,113300,115000,1700,1.5,12100,45280.0,Bachelor's degree,6
+23-1011,Lawyers,23,Legal,863700,904300,40600,4.7,28700,159670.0,Doctoral or professional degree,8
+23-1012,Judicial law clerks,23,Legal,14000,14400,400,2.8,1500,64920.0,Doctoral or professional degree,8
+23-1021,"Administrative law judges, adjudicators, and hearing officers",23,Legal,17400,17400,0,0.0,500,117860.0,Doctoral or professional degree,8
+23-1022,"Arbitrators, mediators, and conciliators",23,Legal,10500,11000,500,4.7,300,75530.0,Bachelor's degree,6
+23-1023,"Judges, magistrate judges, and magistrates",23,Legal,25300,26000,700,2.8,800,153990.0,Doctoral or professional degree,8
+23-2011,Paralegals and legal assistants,23,Legal,404900,403800,-1100,-0.3,40800,62890.0,Associate's degree,5
+23-2093,"Title examiners, abstractors, and searchers",23,Legal,59800,61100,1300,2.1,5300,58650.0,High school diploma or equivalent,2
+23-2099,"Legal support workers, all other",23,Legal,50200,50000,-100,-0.3,4700,72110.0,Associate's degree,5
+25-1011,"Business teachers, postsecondary",25,Educational instruction and library,103600,109700,6100,5.9,7600,99080.0,Doctoral or professional degree,8
+25-1021,"Computer science teachers, postsecondary",25,Educational instruction and library,43900,46100,2200,4.9,3200,96980.0,Doctoral or professional degree,8
+25-1022,"Mathematical science teachers, postsecondary",25,Educational instruction and library,57100,58100,1000,1.7,3900,79940.0,Doctoral or professional degree,8
+25-1031,"Architecture teachers, postsecondary",25,Educational instruction and library,9700,10000,300,2.6,700,96870.0,Doctoral or professional degree,8
+25-1032,"Engineering teachers, postsecondary",25,Educational instruction and library,50900,54900,3900,7.8,3900,109270.0,Doctoral or professional degree,8
+25-1041,"Agricultural sciences teachers, postsecondary",25,Educational instruction and library,10900,11200,300,2.9,800,98700.0,Doctoral or professional degree,8
+25-1042,"Biological science teachers, postsecondary",25,Educational instruction and library,62000,66500,4500,7.3,4700,84620.0,Doctoral or professional degree,8
+25-1043,"Forestry and conservation science teachers, postsecondary",25,Educational instruction and library,1800,1900,100,2.8,100,101420.0,Doctoral or professional degree,8
+25-1051,"Atmospheric, earth, marine, and space sciences teachers, postsecondary",25,Educational instruction and library,12000,12300,300,2.4,800,103170.0,Doctoral or professional degree,8
+25-1052,"Chemistry teachers, postsecondary",25,Educational instruction and library,24900,25400,600,2.3,1700,93250.0,Doctoral or professional degree,8
+25-1053,"Environmental science teachers, postsecondary",25,Educational instruction and library,8400,8700,200,2.7,600,94980.0,Doctoral or professional degree,8
+25-1054,"Physics teachers, postsecondary",25,Educational instruction and library,16400,16800,400,2.4,1100,100310.0,Doctoral or professional degree,8
+25-1061,"Anthropology and archeology teachers, postsecondary",25,Educational instruction and library,6500,6700,200,2.6,400,99650.0,Doctoral or professional degree,8
+25-1062,"Area, ethnic, and cultural studies teachers, postsecondary",25,Educational instruction and library,14300,14700,400,2.7,1000,85020.0,Doctoral or professional degree,8
+25-1063,"Economics teachers, postsecondary",25,Educational instruction and library,14600,15000,400,2.4,1000,123920.0,Doctoral or professional degree,8
+25-1064,"Geography teachers, postsecondary",25,Educational instruction and library,4100,4200,100,2.7,300,97590.0,Doctoral or professional degree,8
+25-1065,"Political science teachers, postsecondary",25,Educational instruction and library,21500,22000,500,2.5,1500,98070.0,Doctoral or professional degree,8
+25-1066,"Psychology teachers, postsecondary",25,Educational instruction and library,52300,54400,2100,4.0,3700,80340.0,Doctoral or professional degree,8
+25-1067,"Sociology teachers, postsecondary",25,Educational instruction and library,14600,15000,300,2.2,1000,84290.0,Doctoral or professional degree,8
+25-1069,"Social sciences teachers, postsecondary, all other",25,Educational instruction and library,19600,19900,300,1.6,1300,72990.0,Doctoral or professional degree,8
+25-1071,"Health specialties teachers, postsecondary",25,Educational instruction and library,278400,328300,49900,17.9,24900,107310.0,Doctoral or professional degree,8
+25-1072,"Nursing instructors and teachers, postsecondary",25,Educational instruction and library,96100,112600,16500,17.1,8500,80250.0,Doctoral or professional degree,8
+25-1081,"Education teachers, postsecondary",25,Educational instruction and library,77200,79200,1900,2.5,5300,75350.0,Doctoral or professional degree,8
+25-1082,"Library science teachers, postsecondary",25,Educational instruction and library,4500,4600,100,2.7,300,80340.0,Doctoral or professional degree,8
+25-1111,"Criminal justice and law enforcement teachers, postsecondary",25,Educational instruction and library,15700,15900,200,1.5,1100,76590.0,Doctoral or professional degree,8
+25-1112,"Law teachers, postsecondary",25,Educational instruction and library,25800,26500,700,2.6,1800,128500.0,Doctoral or professional degree,8
+25-1113,"Social work teachers, postsecondary",25,Educational instruction and library,16000,16400,400,2.6,1100,77570.0,Doctoral or professional degree,8
+25-1121,"Art, drama, and music teachers, postsecondary",25,Educational instruction and library,116900,119500,2600,2.2,8000,78620.0,Master's degree,7
+25-1122,"Communications teachers, postsecondary",25,Educational instruction and library,35800,36500,800,2.1,2400,78580.0,Doctoral or professional degree,8
+25-1123,"English language and literature teachers, postsecondary",25,Educational instruction and library,69300,69300,0,0.0,4500,78760.0,Doctoral or professional degree,8
+25-1124,"Foreign language and literature teachers, postsecondary",25,Educational instruction and library,24600,24700,100,0.2,1600,79350.0,Doctoral or professional degree,8
+25-1125,"History teachers, postsecondary",25,Educational instruction and library,23200,23200,0,0.0,1500,83820.0,Doctoral or professional degree,8
+25-1126,"Philosophy and religion teachers, postsecondary",25,Educational instruction and library,26800,27300,500,2.0,1800,80260.0,Doctoral or professional degree,8
+25-1192,"Family and consumer sciences teachers, postsecondary",25,Educational instruction and library,3400,3500,100,2.4,200,75870.0,Doctoral or professional degree,8
+25-1193,"Recreation and fitness studies teachers, postsecondary",25,Educational instruction and library,15200,15600,300,2.2,1000,77270.0,Doctoral or professional degree,8
+25-1194,"Career/technical education teachers, postsecondary",25,Educational instruction and library,123100,122700,-400,-0.3,8000,63820.0,Bachelor's degree,6
+25-1199,"Postsecondary teachers, all other",25,Educational instruction and library,183200,186800,3600,2.0,12500,77640.0,Doctoral or professional degree,8
+25-2011,"Preschool teachers, except special education",25,Educational instruction and library,583200,609400,26200,4.5,66700,38140.0,Associate's degree,5
+25-2012,"Kindergarten teachers, except special education",25,Educational instruction and library,111200,110900,-300,-0.3,11900,62680.0,Bachelor's degree,6
+25-2021,"Elementary school teachers, except special education",25,Educational instruction and library,1419300,1413400,-5800,-0.4,87500,63970.0,Bachelor's degree,6
+25-2022,"Middle school teachers, except special and career/technical education",25,Educational instruction and library,630100,627400,-2600,-0.4,38800,64370.0,Bachelor's degree,6
+25-2023,"Career/technical education teachers, middle school",25,Educational instruction and library,16600,16600,-100,-0.5,1000,65030.0,Bachelor's degree,6
+25-2031,"Secondary school teachers, except special and career/technical education",25,Educational instruction and library,1087500,1085000,-2500,-0.2,63500,72040.0,Bachelor's degree,6
+25-2032,"Career/technical education teachers, secondary school",25,Educational instruction and library,110500,110100,-400,-0.4,6400,66270.0,Bachelor's degree,6
+25-2051,"Special education teachers, preschool",25,Educational instruction and library,30500,31300,700,2.4,2000,64830.0,Bachelor's degree,6
+25-2052,"Special education teachers, kindergarten and elementary school",25,Educational instruction and library,259100,258100,-900,-0.4,16400,65120.0,Bachelor's degree,6
+25-2057,"Special education teachers, middle school",25,Educational instruction and library,94800,94400,-400,-0.4,6000,66810.0,Bachelor's degree,6
+25-2058,"Special education teachers, secondary school",25,Educational instruction and library,164800,164500,-400,-0.2,10400,74260.0,Bachelor's degree,6
+25-2059,"Special education teachers, all other",25,Educational instruction and library,34800,35500,700,1.9,2300,76580.0,Bachelor's degree,6
+25-3011,"Adult basic education, adult secondary education, and english as a second language instructors",25,Educational instruction and library,41100,35400,-5700,-13.9,3800,61540.0,Bachelor's degree,6
+25-3021,Self-enrichment teachers,25,Educational instruction and library,419100,433700,14600,3.5,50000,46800.0,High school diploma or equivalent,2
+25-3031,"Substitute teachers, short-term",25,Educational instruction and library,556100,567000,10900,2.0,65000,41670.0,Bachelor's degree,6
+25-3041,Tutors,25,Educational instruction and library,208400,208000,-500,-0.2,34200,43350.0,"Some college, no degree",3
+25-3099,"Teachers and instructors, all other",25,Educational instruction and library,138600,138300,-300,-0.2,15700,66140.0,Bachelor's degree,6
+25-4011,Archivists,25,Educational instruction and library,10300,10600,300,3.4,1100,64550.0,Master's degree,7
+25-4012,Curators,25,Educational instruction and library,14200,14900,700,4.9,1600,63420.0,Master's degree,7
+25-4013,Museum technicians and conservators,25,Educational instruction and library,14000,14500,500,3.6,1600,51440.0,Bachelor's degree,6
+25-4022,Librarians and media collections specialists,25,Educational instruction and library,142300,145900,3600,2.6,12600,68270.0,Master's degree,7
+25-4031,Library technicians,25,Educational instruction and library,72800,68100,-4600,-6.4,10800,44580.0,Postsecondary nondegree award,4
+25-9021,Farm and home management educators,25,Educational instruction and library,9700,9400,-300,-3.2,800,60220.0,Master's degree,7
+25-9031,Instructional coordinators,25,Educational instruction and library,248700,252800,4100,1.6,23100,77440.0,Master's degree,7
+25-9044,"Teaching assistants, postsecondary",25,Educational instruction and library,205500,211000,5500,2.7,25700,42910.0,Bachelor's degree,6
+25-9045,"Teaching assistants, except postsecondary",25,Educational instruction and library,1463000,1458000,-4900,-0.3,176200,36780.0,"Some college, no degree",3
+25-9099,"Educational instruction and library workers, all other",25,Educational instruction and library,136800,139300,2500,1.8,12700,50890.0,Bachelor's degree,6
+27-1011,Art directors,27,"Arts, design, entertainment, sports, and media",140200,146000,5900,4.2,12200,114850.0,Bachelor's degree,6
+27-1012,Craft artists,27,"Arts, design, entertainment, sports, and media",11500,11800,200,2.0,1000,46080.0,No formal educational credential,1
+27-1013,"Fine artists, including painters, sculptors, and illustrators",27,"Arts, design, entertainment, sports, and media",28900,28000,-800,-2.9,2200,55490.0,Bachelor's degree,6
+27-1014,Special effects artists and animators,27,"Arts, design, entertainment, sports, and media",51900,51800,-100,-0.3,4200,102030.0,Bachelor's degree,6
+27-1019,"Artists and related workers, all other",27,"Arts, design, entertainment, sports, and media",13000,13200,300,2.0,1100,71240.0,No formal educational credential,1
+27-1021,Commercial and industrial designers,27,"Arts, design, entertainment, sports, and media",35400,36300,900,2.4,2800,83910.0,Bachelor's degree,6
+27-1022,Fashion designers,27,"Arts, design, entertainment, sports, and media",32700,32800,0,0.1,2500,80960.0,Bachelor's degree,6
+27-1023,Floral designers,27,"Arts, design, entertainment, sports, and media",45200,42700,-2500,-5.6,5200,37360.0,High school diploma or equivalent,2
+27-1024,Graphic designers,27,"Arts, design, entertainment, sports, and media",253100,248800,-4200,-1.7,16000,62960.0,Bachelor's degree,6
+27-1025,Interior designers,27,"Arts, design, entertainment, sports, and media",97100,99700,2600,2.7,7700,67190.0,Bachelor's degree,6
+27-1026,Merchandise displayers and window trimmers,27,"Arts, design, entertainment, sports, and media",164800,169200,4400,2.7,17200,39390.0,High school diploma or equivalent,2
+27-1027,Set and exhibit designers,27,"Arts, design, entertainment, sports, and media",31600,32000,500,1.4,2200,75240.0,Bachelor's degree,6
+27-1029,"Designers, all other",27,"Arts, design, entertainment, sports, and media",29500,29900,400,1.2,2100,64950.0,Bachelor's degree,6
+27-2011,Actors,27,"Arts, design, entertainment, sports, and media",67500,67500,0,0.0,6300,,"Some college, no degree",3
+27-2012,Producers and directors,27,"Arts, design, entertainment, sports, and media",181000,188300,7300,4.0,12100,90360.0,Bachelor's degree,6
+27-2021,Athletes and sports competitors,27,"Arts, design, entertainment, sports, and media",22900,24100,1300,5.5,2200,66710.0,No formal educational credential,1
+27-2022,Coaches and scouts,27,"Arts, design, entertainment, sports, and media",298800,316900,18100,6.1,36400,47320.0,Bachelor's degree,6
+27-2023,"Umpires, referees, and other sports officials",27,"Arts, design, entertainment, sports, and media",18200,19200,900,5.2,4300,40710.0,High school diploma or equivalent,2
+27-2031,Dancers,27,"Arts, design, entertainment, sports, and media",13800,14100,300,2.2,1600,,No formal educational credential,1
+27-2032,Choreographers,27,"Arts, design, entertainment, sports, and media",4700,4900,100,3.1,600,55310.0,High school diploma or equivalent,2
+27-2041,Music directors and composers,27,"Arts, design, entertainment, sports, and media",51100,51700,600,1.2,4200,73710.0,Bachelor's degree,6
+27-2042,Musicians and singers,27,"Arts, design, entertainment, sports, and media",170400,170900,600,0.3,17400,,No formal educational credential,1
+27-2091,"Disc jockeys, except radio",27,"Arts, design, entertainment, sports, and media",16900,17600,600,3.8,1700,,High school diploma or equivalent,2
+27-2099,"Entertainers and performers, sports and related workers, all other",27,"Arts, design, entertainment, sports, and media",43700,45800,2100,4.7,4500,,No formal educational credential,1
+27-3011,Broadcast announcers and radio disc jockeys,27,"Arts, design, entertainment, sports, and media",21800,20200,-1700,-7.6,2000,47340.0,Bachelor's degree,6
+27-3023,"News analysts, reporters, and journalists",27,"Arts, design, entertainment, sports, and media",47100,44300,-2800,-5.9,3400,62200.0,Bachelor's degree,6
+27-3031,Public relations specialists,27,"Arts, design, entertainment, sports, and media",314500,320200,5700,1.8,23000,74750.0,Bachelor's degree,6
+27-3041,Editors,27,"Arts, design, entertainment, sports, and media",105000,103800,-1100,-1.1,7900,77920.0,Bachelor's degree,6
+27-3042,Technical writers,27,"Arts, design, entertainment, sports, and media",46400,46700,400,0.8,3200,90390.0,Bachelor's degree,6
+27-3043,Writers and authors,27,"Arts, design, entertainment, sports, and media",140300,139900,-500,-0.3,11900,76910.0,Bachelor's degree,6
+27-3091,Interpreters and translators,27,"Arts, design, entertainment, sports, and media",73900,75400,1500,2.0,6000,60170.0,Bachelor's degree,6
+27-3092,Court reporters and simultaneous captioners,27,"Arts, design, entertainment, sports, and media",19900,19900,0,-0.1,1800,72420.0,Postsecondary nondegree award,4
+27-3099,"Media and communication workers, all other",27,"Arts, design, entertainment, sports, and media",25500,26500,1000,3.9,2000,73620.0,High school diploma or equivalent,2
+27-4011,Audio and video technicians,27,"Arts, design, entertainment, sports, and media",87600,91100,3400,3.9,6600,58100.0,Postsecondary nondegree award,4
+27-4012,Broadcast technicians,27,"Arts, design, entertainment, sports, and media",24100,23300,-800,-3.1,1600,59570.0,Associate's degree,5
+27-4014,Sound engineering technicians,27,"Arts, design, entertainment, sports, and media",15000,14600,-500,-3.1,1000,73130.0,Postsecondary nondegree award,4
+27-4015,Lighting technicians,27,"Arts, design, entertainment, sports, and media",9900,9400,-500,-4.8,600,68060.0,Postsecondary nondegree award,4
+27-4021,Photographers,27,"Arts, design, entertainment, sports, and media",145000,144000,-1000,-0.7,10700,44660.0,High school diploma or equivalent,2
+27-4031,"Camera operators, television, video, and film",27,"Arts, design, entertainment, sports, and media",32600,33000,400,1.3,2500,74990.0,Bachelor's degree,6
+27-4032,Film and video editors,27,"Arts, design, entertainment, sports, and media",39400,40800,1500,3.7,3100,75420.0,Bachelor's degree,6
+27-4099,"Media and communication equipment workers, all other",27,"Arts, design, entertainment, sports, and media",14000,14300,200,1.6,1000,70720.0,High school diploma or equivalent,2
+29-1011,Chiropractors,29,Healthcare practitioners and technical,61700,67000,5300,8.7,2600,79200.0,Doctoral or professional degree,8
+29-1021,"Dentists, general",29,Healthcare practitioners and technical,141900,150000,8100,5.7,4200,170950.0,Doctoral or professional degree,8
+29-1022,Oral and maxillofacial surgeons,29,Healthcare practitioners and technical,5600,5900,300,5.6,200,352220.0,Doctoral or professional degree,8
+29-1023,Orthodontists,29,Healthcare practitioners and technical,7100,7500,400,6.0,200,289140.0,Doctoral or professional degree,8
+29-1024,Prosthodontists,29,Healthcare practitioners and technical,1000,1100,100,5.8,0,311180.0,Doctoral or professional degree,8
+29-1029,"Dentists, all other specialists",29,Healthcare practitioners and technical,5800,5900,100,1.3,100,224990.0,Doctoral or professional degree,8
+29-1031,Dietitians and nutritionists,29,Healthcare practitioners and technical,86300,93000,6700,7.7,5700,76400.0,Bachelor's degree,6
+29-1041,Optometrists,29,Healthcare practitioners and technical,45100,49400,4300,9.5,2000,136570.0,Doctoral or professional degree,8
+29-1051,Pharmacists,29,Healthcare practitioners and technical,325200,342300,17100,5.2,12500,140910.0,Doctoral or professional degree,8
+29-1071,Physician assistants,29,Healthcare practitioners and technical,168900,204600,35700,21.1,11500,135880.0,Master's degree,7
+29-1081,Podiatrists,29,Healthcare practitioners and technical,10000,10200,200,2.0,200,160300.0,Doctoral or professional degree,8
+29-1122,Occupational therapists,29,Healthcare practitioners and technical,169600,194800,25200,14.8,10000,100330.0,Master's degree,7
+29-1123,Physical therapists,29,Healthcare practitioners and technical,283700,317600,33800,11.9,13400,102760.0,Doctoral or professional degree,8
+29-1124,Radiation therapists,29,Healthcare practitioners and technical,17400,17900,500,2.8,700,105310.0,Associate's degree,5
+29-1125,Recreational therapists,29,Healthcare practitioners and technical,15600,16300,800,4.8,1400,61960.0,Bachelor's degree,6
+29-1126,Respiratory therapists,29,Healthcare practitioners and technical,142000,154200,12100,8.5,8600,82280.0,Associate's degree,5
+29-1127,Speech-language pathologists,29,Healthcare practitioners and technical,193400,225500,32100,16.6,12500,97870.0,Master's degree,7
+29-1128,Exercise physiologists,29,Healthcare practitioners and technical,21200,23900,2700,12.8,1400,59460.0,Bachelor's degree,6
+29-1129,"Therapists, all other",29,Healthcare practitioners and technical,56100,63200,7100,12.6,3600,77930.0,Bachelor's degree,6
+29-1131,Veterinarians,29,Healthcare practitioners and technical,91100,99600,8600,9.4,3100,130100.0,Doctoral or professional degree,8
+29-1141,Registered nurses,29,Healthcare practitioners and technical,3465400,3660100,194700,5.6,180800,97550.0,Bachelor's degree,6
+29-1151,Nurse anesthetists,29,Healthcare practitioners and technical,54500,59800,5300,9.7,2400,236590.0,Master's degree,7
+29-1161,Nurse midwives,29,Healthcare practitioners and technical,8200,9100,900,11.5,400,134040.0,Master's degree,7
+29-1171,Nurse practitioners,29,Healthcare practitioners and technical,336300,474100,137800,41.0,29400,132300.0,Master's degree,7
+29-1181,Audiologists,29,Healthcare practitioners and technical,14200,15700,1600,11.0,600,95780.0,Doctoral or professional degree,8
+29-1211,Anesthesiologists,29,Healthcare practitioners and technical,41500,43000,1500,3.6,1100,391490.0,Doctoral or professional degree,8
+29-1212,Cardiologists,29,Healthcare practitioners and technical,18500,19400,900,4.8,500,496010.0,Doctoral or professional degree,8
+29-1213,Dermatologists,29,Healthcare practitioners and technical,12200,13000,800,6.8,400,328730.0,Doctoral or professional degree,8
+29-1214,Emergency medicine physicians,29,Healthcare practitioners and technical,34900,36100,1100,3.2,900,335550.0,Doctoral or professional degree,8
+29-1215,Family medicine physicians,29,Healthcare practitioners and technical,114300,118000,3700,3.3,2900,244180.0,Doctoral or professional degree,8
+29-1216,General internal medicine physicians,29,Healthcare practitioners and technical,73100,76000,2900,4.0,1900,256560.0,Doctoral or professional degree,8
+29-1217,Neurologists,29,Healthcare practitioners and technical,11400,12100,700,6.4,300,248560.0,Doctoral or professional degree,8
+29-1218,Obstetricians and gynecologists,29,Healthcare practitioners and technical,22800,23200,400,1.7,500,292910.0,Doctoral or professional degree,8
+29-1221,"Pediatricians, general",29,Healthcare practitioners and technical,42200,42900,600,1.5,1000,210040.0,Doctoral or professional degree,8
+29-1222,"Physicians, pathologists",29,Healthcare practitioners and technical,11800,12400,600,4.8,300,312400.0,Doctoral or professional degree,8
+29-1223,Psychiatrists,29,Healthcare practitioners and technical,30000,32100,2100,7.2,900,281870.0,Doctoral or professional degree,8
+29-1224,Radiologists,29,Healthcare practitioners and technical,28700,29600,1000,3.4,700,420860.0,Doctoral or professional degree,8
+29-1229,"Physicians, all other",29,Healthcare practitioners and technical,367400,380100,12600,3.4,9400,265930.0,Doctoral or professional degree,8
+29-1241,"Ophthalmologists, except pediatric",29,Healthcare practitioners and technical,9700,10200,400,4.5,200,300080.0,Doctoral or professional degree,8
+29-1242,"Orthopedic surgeons, except pediatric",29,Healthcare practitioners and technical,15500,16100,600,4.0,400,358550.0,Doctoral or professional degree,8
+29-1243,Pediatric surgeons,29,Healthcare practitioners and technical,1300,1300,0,2.0,0,559030.0,Doctoral or professional degree,8
+29-1249,"Surgeons, all other",29,Healthcare practitioners and technical,27500,28600,1100,4.0,700,414010.0,Doctoral or professional degree,8
+29-1291,Acupuncturists,29,Healthcare practitioners and technical,14800,16000,1300,8.6,800,76040.0,Master's degree,7
+29-1292,Dental hygienists,29,Healthcare practitioners and technical,225300,243200,17900,8.0,15000,98100.0,Associate's degree,5
+29-1299,"Healthcare diagnosing or treating practitioners, all other",29,Healthcare practitioners and technical,39600,41800,2200,5.5,1900,115210.0,Master's degree,7
+29-2010,Clinical laboratory technologists and technicians,29,Healthcare practitioners and technical,343000,352400,9400,2.7,20800,62930.0,Bachelor's degree,6
+29-2031,Cardiovascular technologists and technicians,29,Healthcare practitioners and technical,64500,66900,2400,3.7,3400,74310.0,Associate's degree,5
+29-2032,Diagnostic medical sonographers,29,Healthcare practitioners and technical,92200,105100,12900,13.9,6000,96590.0,Associate's degree,5
+29-2033,Nuclear medicine technologists,29,Healthcare practitioners and technical,17400,18200,800,4.4,800,101370.0,Associate's degree,5
+29-2034,Radiologic technologists and technicians,29,Healthcare practitioners and technical,234200,246000,11800,5.0,13000,80110.0,Associate's degree,5
+29-2035,Magnetic resonance imaging technologists,29,Healthcare practitioners and technical,43900,47300,3400,7.7,2300,95480.0,Associate's degree,5
+29-2036,Medical dosimetrists,29,Healthcare practitioners and technical,3500,3700,200,5.0,200,147470.0,Bachelor's degree,6
+29-2042,Emergency medical technicians,29,Healthcare practitioners and technical,181900,192500,10600,5.8,13800,44470.0,Postsecondary nondegree award,4
+29-2043,Paramedics,29,Healthcare practitioners and technical,102200,108000,5800,5.7,4300,60600.0,Postsecondary nondegree award,4
+29-2051,Dietetic technicians,29,Healthcare practitioners and technical,32100,32900,900,2.7,4200,37640.0,Associate's degree,5
+29-2052,Pharmacy technicians,29,Healthcare practitioners and technical,471200,501300,30100,6.4,44700,45750.0,High school diploma or equivalent,2
+29-2053,Psychiatric technicians,29,Healthcare practitioners and technical,161500,197500,36000,22.3,17000,45130.0,Postsecondary nondegree award,4
+29-2055,Surgical technologists,29,Healthcare practitioners and technical,118400,124300,5900,5.0,7100,64650.0,Postsecondary nondegree award,4
+29-2056,Veterinary technologists and technicians,29,Healthcare practitioners and technical,131400,143800,12300,9.4,13400,47380.0,Associate's degree,5
+29-2057,Ophthalmic medical technicians,29,Healthcare practitioners and technical,72500,88000,15500,21.4,11800,45570.0,Postsecondary nondegree award,4
+29-2061,Licensed practical and licensed vocational nurses,29,Healthcare practitioners and technical,666900,686700,19700,3.0,51800,64400.0,Postsecondary nondegree award,4
+29-2072,Medical records specialists,29,Healthcare practitioners and technical,200700,216300,15600,7.8,14000,51140.0,Postsecondary nondegree award,4
+29-2081,"Opticians, dispensing",29,Healthcare practitioners and technical,74300,77400,3100,4.2,5600,47260.0,High school diploma or equivalent,2
+29-2091,Orthotists and prosthetists,29,Healthcare practitioners and technical,9500,10700,1200,12.9,700,81110.0,Master's degree,7
+29-2092,Hearing aid specialists,29,Healthcare practitioners and technical,11200,13400,2200,19.4,900,65160.0,High school diploma or equivalent,2
+29-2099,"Health technologists and technicians, all other",29,Healthcare practitioners and technical,185600,196400,10900,5.9,12400,50290.0,Postsecondary nondegree award,4
+29-9021,Health information technologists and medical registrars,29,Healthcare practitioners and technical,42000,48600,6700,15.9,3000,68020.0,Associate's degree,5
+29-9091,Athletic trainers,29,Healthcare practitioners and technical,35200,39600,4400,12.7,2400,62520.0,Master's degree,7
+29-9092,Genetic counselors,29,Healthcare practitioners and technical,4200,4600,400,10.4,300,100040.0,Master's degree,7
+29-9093,Surgical assistants,29,Healthcare practitioners and technical,24400,25900,1500,6.1,1400,66800.0,Postsecondary nondegree award,4
+29-9099,"Healthcare practitioners and technical workers, all other",29,Healthcare practitioners and technical,39100,41000,2000,5.1,2200,65790.0,Postsecondary nondegree award,4
+31-1120,Home health and personal care aides,31,Healthcare support,4677100,5524400,847300,18.1,760500,35800.0,High school diploma or equivalent,2
+31-1131,Nursing assistants,31,Healthcare support,1505900,1544900,39000,2.6,196200,42260.0,Postsecondary nondegree award,4
+31-1132,Orderlies,31,Healthcare support,52800,54900,2100,4.0,7200,38290.0,High school diploma or equivalent,2
+31-1133,Psychiatric aides,31,Healthcare support,36900,37600,700,1.9,4900,44910.0,High school diploma or equivalent,2
+31-2011,Occupational therapy assistants,31,Healthcare support,52200,63400,11200,21.5,8100,72300.0,Associate's degree,5
+31-2012,Occupational therapy aides,31,Healthcare support,4400,4600,200,3.6,600,39160.0,High school diploma or equivalent,2
+31-2021,Physical therapist assistants,31,Healthcare support,114100,140400,26200,23.0,18500,68380.0,Associate's degree,5
+31-2022,Physical therapist aides,31,Healthcare support,49000,51000,2000,4.0,6400,35240.0,High school diploma or equivalent,2
+31-9011,Massage therapists,31,Healthcare support,155400,179100,23700,15.3,20400,58450.0,Postsecondary nondegree award,4
+31-9091,Dental assistants,31,Healthcare support,388600,417400,28800,7.4,53000,48070.0,Postsecondary nondegree award,4
+31-9092,Medical assistants,31,Healthcare support,833900,941500,107600,12.9,109700,45690.0,Postsecondary nondegree award,4
+31-9093,Medical equipment preparers,31,Healthcare support,79900,88600,8700,10.8,10700,47700.0,High school diploma or equivalent,2
+31-9094,Medical transcriptionists,31,Healthcare support,42000,40200,-1900,-4.4,6200,40410.0,Postsecondary nondegree award,4
+31-9095,Pharmacy aides,31,Healthcare support,39200,39000,-300,-0.7,5100,37680.0,High school diploma or equivalent,2
+31-9096,Veterinary assistants and laboratory animal caretakers,31,Healthcare support,132100,144200,12000,9.1,23200,38150.0,High school diploma or equivalent,2
+31-9097,Phlebotomists,31,Healthcare support,143900,153700,9800,6.8,18000,45230.0,Postsecondary nondegree award,4
+31-9099,"Healthcare support workers, all other",31,Healthcare support,113900,119400,5500,4.8,14100,48430.0,High school diploma or equivalent,2
+33-1011,First-line supervisors of correctional officers,33,Protective service,56300,54800,-1400,-2.5,3700,77970.0,High school diploma or equivalent,2
+33-1012,First-line supervisors of police and detectives,33,Protective service,160200,165400,5200,3.3,10600,106040.0,High school diploma or equivalent,2
+33-1021,First-line supervisors of firefighting and prevention workers,33,Protective service,101600,105400,3800,3.7,6600,93530.0,Postsecondary nondegree award,4
+33-1091,First-line supervisors of security workers,33,Protective service,82700,85700,3000,3.7,6800,55940.0,High school diploma or equivalent,2
+33-1099,"First-line supervisors of protective service workers, all other",33,Protective service,21600,22000,400,1.9,1700,76400.0,High school diploma or equivalent,2
+33-2011,Firefighters,33,Protective service,355300,368400,13100,3.7,26800,59280.0,Postsecondary nondegree award,4
+33-2021,Fire inspectors and investigators,33,Protective service,14700,15300,600,4.2,1600,75920.0,Postsecondary nondegree award,4
+33-2022,Forest fire inspectors and prevention specialists,33,Protective service,3000,3400,400,13.1,400,56870.0,High school diploma or equivalent,2
+33-3011,Bailiffs,33,Protective service,18000,17700,-300,-1.9,1600,56600.0,High school diploma or equivalent,2
+33-3012,Correctional officers and jailers,33,Protective service,397800,368200,-29500,-7.4,28400,58940.0,High school diploma or equivalent,2
+33-3021,Detectives and criminal investigators,33,Protective service,120500,120700,200,0.2,7800,93790.0,High school diploma or equivalent,2
+33-3031,Fish and game wardens,33,Protective service,6200,5800,-400,-5.7,500,74060.0,Bachelor's degree,6
+33-3041,Parking enforcement workers,33,Protective service,9400,9300,-100,-1.1,800,46730.0,High school diploma or equivalent,2
+33-3051,Police and sheriff's patrol officers,33,Protective service,693200,717300,24200,3.5,51500,76210.0,High school diploma or equivalent,2
+33-3052,Transit and railroad police,33,Protective service,4400,4500,100,3.2,300,90230.0,High school diploma or equivalent,2
+33-9011,Animal control workers,33,Protective service,13800,14300,600,4.0,1500,45660.0,High school diploma or equivalent,2
+33-9021,Private detectives and investigators,33,Protective service,39500,41700,2200,5.5,3200,51220.0,High school diploma or equivalent,2
+33-9031,Gambling surveillance officers and gambling investigators,33,Protective service,9800,9600,-200,-1.8,1100,43370.0,High school diploma or equivalent,2
+33-9032,Security guards,33,Protective service,1294300,1305600,11300,0.9,156000,38020.0,High school diploma or equivalent,2
+33-9091,Crossing guards and flaggers,33,Protective service,94800,98100,3300,3.5,17300,38100.0,No formal educational credential,1
+33-9092,"Lifeguards, ski patrol, and other recreational protective service workers",33,Protective service,162000,170800,8900,5.5,45400,33580.0,No formal educational credential,1
+33-9093,Transportation security screeners,33,Protective service,53500,51200,-2200,-4.2,4500,66770.0,High school diploma or equivalent,2
+33-9094,School bus monitors,33,Protective service,76700,75300,-1400,-1.9,13400,35100.0,High school diploma or equivalent,2
+33-9099,"Protective service workers, all other",33,Protective service,82100,84600,2400,3.0,22600,42540.0,High school diploma or equivalent,2
+35-1011,Chefs and head cooks,35,Food preparation and serving related,220300,234700,14400,6.6,25200,62470.0,High school diploma or equivalent,2
+35-1012,First-line supervisors of food preparation and serving workers,35,Food preparation and serving related,1236400,1303500,67100,5.4,171500,44080.0,High school diploma or equivalent,2
+35-2011,"Cooks, fast food",35,Food preparation and serving related,640500,644100,3600,0.6,86400,30890.0,No formal educational credential,1
+35-2012,"Cooks, institution and cafeteria",35,Food preparation and serving related,454000,466600,12600,2.8,62900,37450.0,No formal educational credential,1
+35-2013,"Cooks, private household",35,Food preparation and serving related,35400,37200,1800,5.1,5000,47940.0,Postsecondary nondegree award,4
+35-2014,"Cooks, restaurant",35,Food preparation and serving related,1417500,1588800,171400,12.1,218600,37390.0,No formal educational credential,1
+35-2015,"Cooks, short order",35,Food preparation and serving related,138700,131500,-7200,-5.2,17400,35880.0,No formal educational credential,1
+35-2019,"Cooks, all other",35,Food preparation and serving related,19700,20800,1000,5.2,2800,37690.0,No formal educational credential,1
+35-2021,Food preparation workers,35,Food preparation and serving related,908500,881300,-27200,-3.0,135700,35320.0,No formal educational credential,1
+35-3011,Bartenders,35,Food preparation and serving related,762600,800500,37900,5.0,121200,34340.0,No formal educational credential,1
+35-3023,Fast food and counter workers,35,Food preparation and serving related,3855900,4079100,223300,5.8,827400,31200.0,No formal educational credential,1
+35-3031,Waiters and waitresses,35,Food preparation and serving related,2284400,2330900,46500,2.0,423100,35230.0,No formal educational credential,1
+35-3041,"Food servers, nonrestaurant",35,Food preparation and serving related,296300,309600,13300,4.5,48800,35360.0,No formal educational credential,1
+35-9011,Dining room and cafeteria attendants and bartender helpers,35,Food preparation and serving related,546600,575500,28900,5.3,95300,33980.0,No formal educational credential,1
+35-9021,Dishwashers,35,Food preparation and serving related,480400,475600,-4800,-1.0,68900,34810.0,No formal educational credential,1
+35-9031,"Hosts and hostesses, restaurant, lounge, and coffee shop",35,Food preparation and serving related,444200,459500,15300,3.4,107100,31200.0,No formal educational credential,1
+35-9099,"Food preparation and serving related workers, all other",35,Food preparation and serving related,85100,89700,4700,5.5,11800,35840.0,No formal educational credential,1
+37-1011,First-line supervisors of housekeeping and janitorial workers,37,Building and grounds cleaning and maintenance,265200,273600,8400,3.2,30800,49100.0,High school diploma or equivalent,2
+37-1012,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",37,Building and grounds cleaning and maintenance,243300,253000,9700,4.0,23900,58430.0,High school diploma or equivalent,2
+37-2011,"Janitors and cleaners, except maids and housekeeping cleaners",37,Building and grounds cleaning and maintenance,2432600,2486200,53600,2.2,321800,36840.0,No formal educational credential,1
+37-2012,Maids and housekeeping cleaners,37,Building and grounds cleaning and maintenance,1332100,1339500,7400,0.6,175500,35510.0,No formal educational credential,1
+37-2019,"Building cleaning workers, all other",37,Building and grounds cleaning and maintenance,18600,19000,400,2.0,2500,44040.0,No formal educational credential,1
+37-2021,Pest control workers,37,Building and grounds cleaning and maintenance,108700,114700,6000,5.5,13700,45250.0,High school diploma or equivalent,2
+37-3011,Landscaping and groundskeeping workers,37,Building and grounds cleaning and maintenance,1188600,1244200,55600,4.7,149500,39150.0,No formal educational credential,1
+37-3012,"Pesticide handlers, sprayers, and applicators, vegetation",37,Building and grounds cleaning and maintenance,25700,26700,1000,3.9,3300,46340.0,High school diploma or equivalent,2
+37-3013,Tree trimmers and pruners,37,Building and grounds cleaning and maintenance,70600,73600,3000,4.2,7900,50960.0,High school diploma or equivalent,2
+37-3019,"Grounds maintenance workers, all other",37,Building and grounds cleaning and maintenance,14200,14800,500,3.7,1800,46860.0,No formal educational credential,1
+39-1013,First-line supervisors of gambling services workers,39,Personal care and service,27200,28100,1000,3.5,2600,63820.0,High school diploma or equivalent,2
+39-1014,"First-line supervisors of entertainment and recreation workers, except gambling services",39,Personal care and service,109300,115100,5800,5.3,10600,48560.0,High school diploma or equivalent,2
+39-1022,First-line supervisors of personal service workers,39,Personal care and service,122500,130200,7700,6.3,12000,48590.0,High school diploma or equivalent,2
+39-2011,Animal trainers,39,Personal care and service,47800,49700,2000,4.2,6500,39990.0,High school diploma or equivalent,2
+39-2021,Animal caretakers,39,Personal care and service,365300,409400,44100,12.1,62800,35360.0,High school diploma or equivalent,2
+39-3011,Gambling dealers,39,Personal care and service,88900,91900,3000,3.4,13300,34320.0,High school diploma or equivalent,2
+39-3012,Gambling and sports book writers and runners,39,Personal care and service,9600,9800,200,1.8,1400,34980.0,High school diploma or equivalent,2
+39-3019,"Gambling service workers, all other",39,Personal care and service,15300,15900,600,4.2,2300,36310.0,High school diploma or equivalent,2
+39-3021,Motion picture projectionists,39,Personal care and service,1500,1400,-100,-6.2,300,38270.0,No formal educational credential,1
+39-3031,"Ushers, lobby attendants, and ticket takers",39,Personal care and service,124500,125600,1100,0.9,27300,32910.0,No formal educational credential,1
+39-3091,Amusement and recreation attendants,39,Personal care and service,408400,423600,15200,3.7,100400,32150.0,No formal educational credential,1
+39-3092,Costume attendants,39,Personal care and service,6600,7000,400,5.9,1700,50400.0,High school diploma or equivalent,2
+39-3093,"Locker room, coatroom, and dressing room attendants",39,Personal care and service,16000,17100,1000,6.4,4000,36300.0,High school diploma or equivalent,2
+39-3099,"Entertainment attendants and related workers, all other",39,Personal care and service,7200,7500,300,4.0,1800,32640.0,High school diploma or equivalent,2
+39-4011,Embalmers,39,Personal care and service,3900,4000,0,0.7,700,58780.0,Associate's degree,5
+39-4012,Crematory operators,39,Personal care and service,3000,3100,100,3.1,500,43650.0,High school diploma or equivalent,2
+39-4021,Funeral attendants,39,Personal care and service,31300,32100,800,2.6,5400,35680.0,High school diploma or equivalent,2
+39-4031,"Morticians, undertakers, and funeral arrangers",39,Personal care and service,26700,27500,800,3.0,3000,55010.0,Associate's degree,5
+39-5011,Barbers,39,Personal care and service,75800,78300,2500,3.3,6900,38210.0,Postsecondary nondegree award,4
+39-5012,"Hairdressers, hairstylists, and cosmetologists",39,Personal care and service,595000,640900,45900,7.7,73400,35790.0,Postsecondary nondegree award,4
+39-5091,"Makeup artists, theatrical and performance",39,Personal care and service,4300,4600,300,6.1,600,97150.0,Postsecondary nondegree award,4
+39-5092,Manicurists and pedicurists,39,Personal care and service,201800,220400,18600,9.2,21900,35760.0,Postsecondary nondegree award,4
+39-5093,Shampooers,39,Personal care and service,15400,16200,900,5.6,2200,32600.0,No formal educational credential,1
+39-5094,Skincare specialists,39,Personal care and service,104200,113300,9100,8.8,14200,45330.0,Postsecondary nondegree award,4
+39-6011,Baggage porters and bellhops,39,Personal care and service,29200,28400,-900,-3.0,3800,37080.0,High school diploma or equivalent,2
+39-6012,Concierges,39,Personal care and service,50200,51500,1300,2.6,6900,38950.0,High school diploma or equivalent,2
+39-7010,Tour and travel guides,39,Personal care and service,62200,66100,3900,6.3,11900,38120.0,High school diploma or equivalent,2
+39-9011,Childcare workers,39,Personal care and service,1010300,990400,-19900,-2.0,150300,34980.0,High school diploma or equivalent,2
+39-9031,Exercise trainers and group fitness instructors,39,Personal care and service,388400,416900,28500,7.3,68000,47160.0,High school diploma or equivalent,2
+39-9032,Recreation workers,39,Personal care and service,346900,361900,15000,4.3,67000,36560.0,High school diploma or equivalent,2
+39-9041,Residential advisors,39,Personal care and service,94100,97400,3300,3.5,16500,42240.0,High school diploma or equivalent,2
+39-9099,"Personal care and service workers, all other",39,Personal care and service,94600,100200,5600,5.9,14400,41600.0,High school diploma or equivalent,2
+41-1011,First-line supervisors of retail sales workers,41,Sales and related,1419800,1367400,-52500,-3.7,113500,48520.0,High school diploma or equivalent,2
+41-1012,First-line supervisors of non-retail sales workers,41,Sales and related,311900,313600,1700,0.5,21700,87520.0,High school diploma or equivalent,2
+41-2011,Cashiers,41,Sales and related,3106300,2905700,-200600,-6.5,521300,32880.0,No formal educational credential,1
+41-2012,Gambling change persons and booth cashiers,41,Sales and related,22000,21600,-400,-1.9,3900,36220.0,No formal educational credential,1
+41-2021,Counter and rental clerks,41,Sales and related,409400,421900,12400,3.0,46100,41300.0,No formal educational credential,1
+41-2022,Parts salespersons,41,Sales and related,273300,281600,8300,3.0,30000,38630.0,No formal educational credential,1
+41-2031,Retail salespersons,41,Sales and related,3998100,3984100,-14000,-0.3,520600,35410.0,No formal educational credential,1
+41-3011,Advertising sales agents,41,Sales and related,99300,92200,-7100,-7.2,7800,64820.0,High school diploma or equivalent,2
+41-3021,Insurance sales agents,41,Sales and related,572600,591400,18800,3.3,43100,62280.0,High school diploma or equivalent,2
+41-3031,"Securities, commodities, and financial services sales agents",41,Sales and related,531000,538500,7500,1.4,35100,78660.0,Bachelor's degree,6
+41-3041,Travel agents,41,Sales and related,61500,61700,100,0.2,5900,50160.0,High school diploma or equivalent,2
+41-3091,"Sales representatives of services, except advertising, insurance, financial services, and travel",41,Sales and related,1272700,1306700,33900,2.7,115700,69990.0,High school diploma or equivalent,2
+41-4011,"Sales representatives, wholesale and manufacturing, technical and scientific products",41,Sales and related,292000,295500,3500,1.2,23600,104920.0,Bachelor's degree,6
+41-4012,"Sales representatives, wholesale and manufacturing, except technical and scientific products",41,Sales and related,1279400,1268200,-11200,-0.9,99800,72080.0,High school diploma or equivalent,2
+41-9011,Demonstrators and product promoters,41,Sales and related,70400,70500,100,0.2,11400,39320.0,No formal educational credential,1
+41-9012,Models,41,Sales and related,4200,4100,-100,-2.1,700,48470.0,No formal educational credential,1
+41-9021,Real estate brokers,41,Sales and related,103500,104300,800,0.8,7800,73220.0,High school diploma or equivalent,2
+41-9022,Real estate sales agents,41,Sales and related,427000,434500,7400,1.7,32600,52830.0,High school diploma or equivalent,2
+41-9031,Sales engineers,41,Sales and related,51600,53000,1400,2.8,3800,124900.0,Bachelor's degree,6
+41-9041,Telemarketers,41,Sales and related,60900,47800,-13000,-21.4,5800,35450.0,No formal educational credential,1
+41-9091,"Door-to-door sales workers, news and street vendors, and related workers",41,Sales and related,50900,45600,-5300,-10.4,4800,41380.0,No formal educational credential,1
+41-9099,"Sales and related workers, all other",41,Sales and related,115300,116600,1300,1.1,13100,48280.0,High school diploma or equivalent,2
+43-1011,First-line supervisors of office and administrative support workers,43,Office and administrative support,1506100,1507000,900,0.1,127400,69500.0,High school diploma or equivalent,2
+43-2011,"Switchboard operators, including answering service",43,Office and administrative support,35400,26200,-9200,-26.0,3100,38630.0,High school diploma or equivalent,2
+43-2021,Telephone operators,43,Office and administrative support,3500,2500,-1000,-27.6,200,41740.0,High school diploma or equivalent,2
+43-2099,"Communications equipment operators, all other",43,Office and administrative support,1200,1300,0,1.0,100,54680.0,High school diploma or equivalent,2
+43-3011,Bill and account collectors,43,Office and administrative support,160200,143400,-16700,-10.4,11200,47030.0,High school diploma or equivalent,2
+43-3021,Billing and posting clerks,43,Office and administrative support,418000,417700,-200,-0.1,37000,48500.0,High school diploma or equivalent,2
+43-3031,"Bookkeeping, accounting, and auditing clerks",43,Office and administrative support,1532400,1446800,-85600,-5.6,144100,50670.0,"Some college, no degree",3
+43-3041,Gambling cage workers,43,Office and administrative support,15000,14600,-500,-3.1,1200,37580.0,High school diploma or equivalent,2
+43-3051,Payroll and timekeeping clerks,43,Office and administrative support,159600,134300,-25400,-15.9,11400,58260.0,High school diploma or equivalent,2
+43-3061,Procurement clerks,43,Office and administrative support,56900,52300,-4600,-8.1,3700,50580.0,High school diploma or equivalent,2
+43-3071,Tellers,43,Office and administrative support,339200,294500,-44700,-13.2,26800,43030.0,High school diploma or equivalent,2
+43-3099,"Financial clerks, all other",43,Office and administrative support,38500,38500,0,0.0,3400,53830.0,High school diploma or equivalent,2
+43-4011,Brokerage clerks,43,Office and administrative support,36900,34100,-2800,-7.6,3400,65750.0,High school diploma or equivalent,2
+43-4021,Correspondence clerks,43,Office and administrative support,4800,4500,-300,-5.6,500,46800.0,High school diploma or equivalent,2
+43-4031,"Court, municipal, and license clerks",43,Office and administrative support,187000,193300,6300,3.4,17100,48700.0,High school diploma or equivalent,2
+43-4041,"Credit authorizers, checkers, and clerks",43,Office and administrative support,12200,11300,-900,-7.4,900,50080.0,High school diploma or equivalent,2
+43-4051,Customer service representatives,43,Office and administrative support,2666000,2524100,-141800,-5.3,289500,44770.0,High school diploma or equivalent,2
+43-4061,"Eligibility interviewers, government programs",43,Office and administrative support,162800,165300,2600,1.6,12700,54210.0,High school diploma or equivalent,2
+43-4071,File clerks,43,Office and administrative support,76200,64200,-12000,-15.8,5600,43600.0,High school diploma or equivalent,2
+43-4081,"Hotel, motel, and resort desk clerks",43,Office and administrative support,264600,269500,4900,1.8,35500,35070.0,High school diploma or equivalent,2
+43-4111,"Interviewers, except eligibility and loan",43,Office and administrative support,153600,137600,-16000,-10.4,13200,45920.0,High school diploma or equivalent,2
+43-4121,"Library assistants, clerical",43,Office and administrative support,89500,83800,-5700,-6.4,12300,36910.0,High school diploma or equivalent,2
+43-4131,Loan interviewers and clerks,43,Office and administrative support,169100,165000,-4100,-2.4,10500,50020.0,High school diploma or equivalent,2
+43-4141,New accounts clerks,43,Office and administrative support,37900,35500,-2500,-6.5,2300,47670.0,High school diploma or equivalent,2
+43-4151,Order clerks,43,Office and administrative support,78900,65100,-13800,-17.5,6300,46170.0,"Some college, no degree",3
+43-4161,"Human resources assistants, except payroll and timekeeping",43,Office and administrative support,96500,90500,-6000,-6.2,7900,50610.0,Associate's degree,5
+43-4171,Receptionists and information clerks,43,Office and administrative support,947500,931600,-16000,-1.7,105100,38010.0,High school diploma or equivalent,2
+43-4181,Reservation and transportation ticket agents and travel clerks,43,Office and administrative support,120100,123100,3000,2.5,11800,44390.0,High school diploma or equivalent,2
+43-4199,"Information and record clerks, all other",43,Office and administrative support,143100,144300,1200,0.8,15000,49500.0,High school diploma or equivalent,2
+43-5011,Cargo and freight agents,43,Office and administrative support,100300,106400,6200,6.2,9000,52260.0,High school diploma or equivalent,2
+43-5021,Couriers and messengers,43,Office and administrative support,228900,247100,18200,8.0,23800,39200.0,High school diploma or equivalent,2
+43-5031,Public safety telecommunicators,43,Office and administrative support,105600,109500,3900,3.7,9000,53040.0,High school diploma or equivalent,2
+43-5032,"Dispatchers, except police, fire, and ambulance",43,Office and administrative support,203500,202100,-1500,-0.7,16000,50340.0,High school diploma or equivalent,2
+43-5041,"Meter readers, utilities",43,Office and administrative support,19700,17600,-2100,-10.5,1400,48150.0,High school diploma or equivalent,2
+43-5051,Postal service clerks,43,Office and administrative support,70900,70700,-200,-0.3,5300,62130.0,No formal educational credential,1
+43-5052,Postal service mail carriers,43,Office and administrative support,316400,315500,-900,-0.3,19600,60550.0,No formal educational credential,1
+43-5053,"Postal service mail sorters, processors, and processing machine operators",43,Office and administrative support,101200,95900,-5300,-5.3,7300,58470.0,No formal educational credential,1
+43-5061,"Production, planning, and expediting clerks",43,Office and administrative support,392100,387100,-5000,-1.3,32600,59650.0,High school diploma or equivalent,2
+43-5071,"Shipping, receiving, and inventory clerks",43,Office and administrative support,827700,765000,-62800,-7.6,61300,45260.0,High school diploma or equivalent,2
+43-5111,"Weighers, measurers, checkers, and samplers, recordkeeping",43,Office and administrative support,53600,51000,-2600,-4.8,4700,46380.0,High school diploma or equivalent,2
+43-6011,Executive secretaries and executive administrative assistants,43,Office and administrative support,489300,489200,-100,0.0,43300,76590.0,High school diploma or equivalent,2
+43-6012,Legal secretaries and administrative assistants,43,Office and administrative support,157600,149300,-8300,-5.2,18100,55570.0,High school diploma or equivalent,2
+43-6013,Medical secretaries and administrative assistants,43,Office and administrative support,979000,1026100,47100,4.8,89200,45930.0,High school diploma or equivalent,2
+43-6014,"Secretaries and administrative assistants, except legal, medical, and executive",43,Office and administrative support,1889800,1775700,-114100,-6.0,163900,47540.0,High school diploma or equivalent,2
+43-9021,Data entry keyers,43,Office and administrative support,131800,98200,-33600,-25.5,7700,41340.0,High school diploma or equivalent,2
+43-9022,Word processors and typists,43,Office and administrative support,40400,26500,-13900,-34.4,1900,49280.0,High school diploma or equivalent,2
+43-9031,Desktop publishers,43,Office and administrative support,4600,4000,-700,-14.5,300,55290.0,Associate's degree,5
+43-9041,Insurance claims and policy processing clerks,43,Office and administrative support,239100,234700,-4400,-1.9,17500,49230.0,High school diploma or equivalent,2
+43-9051,"Mail clerks and mail machine operators, except postal service",43,Office and administrative support,57800,53600,-4100,-7.2,4700,39280.0,High school diploma or equivalent,2
+43-9061,"Office clerks, general",43,Office and administrative support,2600000,2443700,-156200,-6.0,249000,45010.0,High school diploma or equivalent,2
+43-9071,"Office machine operators, except computer",43,Office and administrative support,25800,21900,-3800,-14.9,2100,40960.0,High school diploma or equivalent,2
+43-9081,Proofreaders and copy markers,43,Office and administrative support,8500,8500,-100,-0.9,1100,51120.0,Bachelor's degree,6
+43-9111,Statistical assistants,43,Office and administrative support,5100,5000,-100,-1.8,500,50330.0,Bachelor's degree,6
+43-9199,"Office and administrative support workers, all other",43,Office and administrative support,231100,214100,-17000,-7.3,19100,45670.0,High school diploma or equivalent,2
+45-1011,"First-line supervisors of farming, fishing, and forestry workers",45,"Farming, fishing, and forestry",57600,59800,2200,3.8,7200,59320.0,High school diploma or equivalent,2
+45-2011,Agricultural inspectors,45,"Farming, fishing, and forestry",17800,18200,400,2.3,2500,49940.0,Bachelor's degree,6
+45-2021,Animal breeders,45,"Farming, fishing, and forestry",6900,7100,200,3.0,1000,51130.0,High school diploma or equivalent,2
+45-2041,"Graders and sorters, agricultural products",45,"Farming, fishing, and forestry",45400,43800,-1500,-3.4,5800,35730.0,No formal educational credential,1
+45-2091,Agricultural equipment operators,45,"Farming, fishing, and forestry",66900,72600,5700,8.6,10100,41730.0,No formal educational credential,1
+45-2092,"Farmworkers and laborers, crop, nursery, and greenhouse",45,"Farming, fishing, and forestry",546800,533600,-13200,-2.4,72500,35660.0,No formal educational credential,1
+45-2093,"Farmworkers, farm, ranch, and aquacultural animals",45,"Farming, fishing, and forestry",202100,195700,-6400,-3.2,26600,36670.0,No formal educational credential,1
+45-2099,"Agricultural workers, all other",45,"Farming, fishing, and forestry",9300,9700,400,3.8,1300,39850.0,No formal educational credential,1
+45-3031,Fishing and hunting workers,45,"Farming, fishing, and forestry",28200,27000,-1200,-4.2,3300,,No formal educational credential,1
+45-4011,Forest and conservation workers,45,"Farming, fishing, and forestry",14700,14500,-200,-1.5,2200,43680.0,High school diploma or equivalent,2
+45-4021,Fallers,45,"Farming, fishing, and forestry",4300,3900,-400,-9.9,500,52100.0,High school diploma or equivalent,2
+45-4022,Logging equipment operators,45,"Farming, fishing, and forestry",29300,28200,-1100,-3.8,3700,49740.0,High school diploma or equivalent,2
+45-4023,Log graders and scalers,45,"Farming, fishing, and forestry",4400,4300,-100,-2.2,600,46330.0,High school diploma or equivalent,2
+45-4029,"Logging workers, all other",45,"Farming, fishing, and forestry",2400,2200,-200,-7.6,300,50840.0,High school diploma or equivalent,2
+47-1011,First-line supervisors of construction trades and extraction workers,47,Construction and extraction,913300,959400,46100,5.0,67000,79920.0,High school diploma or equivalent,2
+47-2011,Boilermakers,47,Construction and extraction,10200,10100,-200,-1.8,700,76410.0,High school diploma or equivalent,2
+47-2021,Brickmasons and blockmasons,47,Construction and extraction,62400,63100,700,1.1,4100,62120.0,High school diploma or equivalent,2
+47-2022,Stonemasons,47,Construction and extraction,9300,8800,-500,-5.4,500,57390.0,High school diploma or equivalent,2
+47-2031,Carpenters,47,Construction and extraction,889700,924700,35000,3.9,62800,60580.0,High school diploma or equivalent,2
+47-2041,Carpet installers,47,Construction and extraction,17400,14500,-2800,-16.4,700,50340.0,No formal educational credential,1
+47-2042,"Floor layers, except carpet, wood, and hard tiles",47,Construction and extraction,29800,32400,2700,9.0,2200,56460.0,No formal educational credential,1
+47-2043,Floor sanders and finishers,47,Construction and extraction,4700,4700,100,1.4,300,50440.0,No formal educational credential,1
+47-2044,Tile and stone setters,47,Construction and extraction,45200,49600,4400,9.8,3300,55690.0,No formal educational credential,1
+47-2051,Cement masons and concrete finishers,47,Construction and extraction,204800,208100,3300,1.6,13600,57020.0,No formal educational credential,1
+47-2053,Terrazzo workers and finishers,47,Construction and extraction,1200,1000,-200,-13.0,100,76170.0,High school diploma or equivalent,2
+47-2061,Construction laborers,47,Construction and extraction,1489300,1598600,109300,7.3,120000,47120.0,No formal educational credential,1
+47-2071,"Paving, surfacing, and tamping equipment operators",47,Construction and extraction,42300,41900,-400,-0.9,3100,53340.0,High school diploma or equivalent,2
+47-2072,Pile driver operators,47,Construction and extraction,2300,2200,-100,-5.7,200,73300.0,High school diploma or equivalent,2
+47-2073,Operating engineers and other construction equipment operators,47,Construction and extraction,489500,511800,22300,4.6,39200,59850.0,High school diploma or equivalent,2
+47-2081,Drywall and ceiling tile installers,47,Construction and extraction,102200,104700,2500,2.5,6600,58930.0,No formal educational credential,1
+47-2082,Tapers,47,Construction and extraction,15800,15500,-300,-1.6,900,68270.0,No formal educational credential,1
+47-2111,Electricians,47,Construction and extraction,821000,896900,75900,9.2,72700,63190.0,High school diploma or equivalent,2
+47-2121,Glaziers,47,Construction and extraction,59200,60300,1100,1.9,3900,57080.0,High school diploma or equivalent,2
+47-2131,"Insulation workers, floor, ceiling, and wall",47,Construction and extraction,45100,46200,1100,2.4,3000,49120.0,No formal educational credential,1
+47-2132,"Insulation workers, mechanical",47,Construction and extraction,26700,28100,1400,5.1,1800,58340.0,High school diploma or equivalent,2
+47-2141,"Painters, construction and maintenance",47,Construction and extraction,326900,336700,9800,3.0,24900,49400.0,No formal educational credential,1
+47-2142,Paperhangers,47,Construction and extraction,2300,2400,100,4.3,200,52140.0,No formal educational credential,1
+47-2151,Pipelayers,47,Construction and extraction,33200,32200,-1000,-3.1,2100,49000.0,No formal educational credential,1
+47-2152,"Plumbers, pipefitters, and steamfitters",47,Construction and extraction,510600,545200,34500,6.8,42000,63800.0,High school diploma or equivalent,2
+47-2161,Plasterers and stucco masons,47,Construction and extraction,22900,23600,600,2.8,1500,57660.0,No formal educational credential,1
+47-2171,Reinforcing iron and rebar workers,47,Construction and extraction,16600,15700,-900,-5.3,1000,58970.0,High school diploma or equivalent,2
+47-2181,Roofers,47,Construction and extraction,166900,175600,8800,5.3,12000,55440.0,No formal educational credential,1
+47-2211,Sheet metal workers,47,Construction and extraction,131100,134400,3300,2.5,9800,61800.0,High school diploma or equivalent,2
+47-2221,Structural iron and steel workers,47,Construction and extraction,68300,70400,2100,3.1,5900,62780.0,High school diploma or equivalent,2
+47-2231,Solar photovoltaic installers,47,Construction and extraction,31100,42400,11300,36.5,4200,53140.0,High school diploma or equivalent,2
+47-3011,"Helpers--brickmasons, blockmasons, stonemasons, and tile and marble setters",47,Construction and extraction,14100,12500,-1700,-11.7,1100,47550.0,No formal educational credential,1
+47-3012,Helpers--carpenters,47,Construction and extraction,21900,21500,-400,-1.7,2000,43780.0,No formal educational credential,1
+47-3013,Helpers--electricians,47,Construction and extraction,65000,65400,400,0.6,6100,42670.0,High school diploma or equivalent,2
+47-3014,"Helpers--painters, paperhangers, plasterers, and stucco masons",47,Construction and extraction,7600,7700,100,1.5,700,40470.0,No formal educational credential,1
+47-3015,"Helpers--pipelayers, plumbers, pipefitters, and steamfitters",47,Construction and extraction,45300,46400,1100,2.4,4400,42360.0,High school diploma or equivalent,2
+47-3016,Helpers--roofers,47,Construction and extraction,6100,6100,0,-0.1,600,44160.0,No formal educational credential,1
+47-3019,"Helpers, construction trades, all other",47,Construction and extraction,25200,24900,-300,-1.0,2300,42670.0,No formal educational credential,1
+47-4011,Construction and building inspectors,47,Construction and extraction,153900,153900,0,0.0,14800,74690.0,High school diploma or equivalent,2
+47-4021,Elevator and escalator installers and repairers,47,Construction and extraction,24700,26100,1400,5.7,1900,109910.0,High school diploma or equivalent,2
+47-4031,Fence erectors,47,Construction and extraction,30600,32300,1700,5.6,2500,47980.0,No formal educational credential,1
+47-4041,Hazardous materials removal workers,47,Construction and extraction,52700,53500,800,1.5,4300,49450.0,High school diploma or equivalent,2
+47-4051,Highway maintenance workers,47,Construction and extraction,161800,167300,5500,3.4,11800,50260.0,High school diploma or equivalent,2
+47-4061,Rail-track laying and maintenance equipment operators,47,Construction and extraction,17400,17700,300,1.5,1200,70070.0,High school diploma or equivalent,2
+47-4071,Septic tank servicers and sewer pipe cleaners,47,Construction and extraction,31900,34400,2500,7.8,2800,49880.0,High school diploma or equivalent,2
+47-4090,Miscellaneous construction and related workers,47,Construction and extraction,29500,30600,1100,3.9,2400,49910.0,High school diploma or equivalent,2
+47-5011,"Derrick operators, oil and gas",47,Construction and extraction,10700,10900,200,1.6,900,58620.0,No formal educational credential,1
+47-5012,"Rotary drill operators, oil and gas",47,Construction and extraction,12700,12900,100,0.8,1100,67890.0,No formal educational credential,1
+47-5013,"Service unit operators, oil and gas",47,Construction and extraction,43800,44300,500,1.1,3800,58160.0,No formal educational credential,1
+47-5022,"Excavating and loading machine and dragline operators, surface mining",47,Construction and extraction,34700,35000,400,1.0,2400,57430.0,High school diploma or equivalent,2
+47-5023,"Earth drillers, except oil and gas",47,Construction and extraction,19500,20200,700,3.6,1400,60190.0,High school diploma or equivalent,2
+47-5032,"Explosives workers, ordnance handling experts, and blasters",47,Construction and extraction,5200,5200,0,0.0,400,61390.0,High school diploma or equivalent,2
+47-5041,Continuous mining machine operators,47,Construction and extraction,14000,14400,400,3.2,1400,61810.0,No formal educational credential,1
+47-5043,"Roof bolters, mining",47,Construction and extraction,2200,1800,-400,-18.9,100,78540.0,High school diploma or equivalent,2
+47-5044,"Loading and moving machine operators, underground mining",47,Construction and extraction,5900,5000,-900,-15.8,400,74500.0,No formal educational credential,1
+47-5049,"Underground mining machine operators, all other",47,Construction and extraction,3200,3100,0,-1.0,300,70130.0,No formal educational credential,1
+47-5051,"Rock splitters, quarry",47,Construction and extraction,3500,3700,200,5.8,400,48740.0,No formal educational credential,1
+47-5071,"Roustabouts, oil and gas",47,Construction and extraction,45500,47100,1700,3.6,4100,46960.0,No formal educational credential,1
+47-5081,Helpers--extraction workers,47,Construction and extraction,7100,7200,100,1.7,700,47730.0,High school diploma or equivalent,2
+47-5099,"Extraction workers, all other",47,Construction and extraction,5900,6100,200,3.4,600,57010.0,High school diploma or equivalent,2
+49-1011,"First-line supervisors of mechanics, installers, and repairers",49,"Installation, maintenance, and repair",629000,654500,25500,4.1,48900,79860.0,High school diploma or equivalent,2
+49-2011,"Computer, automated teller, and office machine repairers",49,"Installation, maintenance, and repair",72100,69900,-2100,-3.0,6100,47810.0,"Some college, no degree",3
+49-2021,"Radio, cellular, and tower equipment installers and repairers",49,"Installation, maintenance, and repair",11300,11400,100,1.2,1000,63520.0,Associate's degree,5
+49-2022,"Telecommunications equipment installers and repairers, except line installers",49,"Installation, maintenance, and repair",143100,138400,-4700,-3.3,11300,63890.0,Postsecondary nondegree award,4
+49-2091,Avionics technicians,49,"Installation, maintenance, and repair",19800,21600,1900,9.4,1700,82280.0,Postsecondary nondegree award,4
+49-2092,"Electric motor, power tool, and related repairers",49,"Installation, maintenance, and repair",16100,16800,700,4.4,1400,56210.0,High school diploma or equivalent,2
+49-2093,"Electrical and electronics installers and repairers, transportation equipment",49,"Installation, maintenance, and repair",6600,6900,400,5.4,500,84890.0,Postsecondary nondegree award,4
+49-2094,"Electrical and electronics repairers, commercial and industrial equipment",49,"Installation, maintenance, and repair",65500,65700,200,0.3,4700,74090.0,Postsecondary nondegree award,4
+49-2095,"Electrical and electronics repairers, powerhouse, substation, and relay",49,"Installation, maintenance, and repair",20900,22900,2000,9.7,1800,103020.0,Postsecondary nondegree award,4
+49-2096,"Electronic equipment installers and repairers, motor vehicles",49,"Installation, maintenance, and repair",8600,7400,-1300,-14.5,400,48420.0,High school diploma or equivalent,2
+49-2097,Audiovisual equipment installers and repairers,49,"Installation, maintenance, and repair",22400,23400,1100,4.8,2200,52600.0,Postsecondary nondegree award,4
+49-2098,Security and fire alarm systems installers,49,"Installation, maintenance, and repair",86300,92100,5900,6.8,8500,60070.0,High school diploma or equivalent,2
+49-3011,Aircraft mechanics and service technicians,49,"Installation, maintenance, and repair",140000,147600,7500,5.4,11400,79870.0,Postsecondary nondegree award,4
+49-3021,Automotive body and related repairers,49,"Installation, maintenance, and repair",163200,169300,6100,3.7,12600,54890.0,High school diploma or equivalent,2
+49-3022,Automotive glass installers and repairers,49,"Installation, maintenance, and repair",22600,23900,1300,5.7,1300,47630.0,High school diploma or equivalent,2
+49-3023,Automotive service technicians and mechanics,49,"Installation, maintenance, and repair",825800,866700,40900,5.0,66200,50620.0,Postsecondary nondegree award,4
+49-3031,Bus and truck mechanics and diesel engine specialists,49,"Installation, maintenance, and repair",316000,327400,11400,3.6,24400,61770.0,High school diploma or equivalent,2
+49-3041,Farm equipment mechanics and service technicians,49,"Installation, maintenance, and repair",41900,46400,4500,10.7,3700,56550.0,High school diploma or equivalent,2
+49-3042,"Mobile heavy equipment mechanics, except engines",49,"Installation, maintenance, and repair",180300,192500,12100,6.7,15000,65510.0,High school diploma or equivalent,2
+49-3043,Rail car repairers,49,"Installation, maintenance, and repair",20100,20600,500,2.6,1600,67530.0,High school diploma or equivalent,2
+49-3051,Motorboat mechanics and service technicians,49,"Installation, maintenance, and repair",25000,26200,1200,4.9,2600,57550.0,High school diploma or equivalent,2
+49-3052,Motorcycle mechanics,49,"Installation, maintenance, and repair",14200,14500,300,2.1,1400,48580.0,Postsecondary nondegree award,4
+49-3053,Outdoor power equipment and other small engine mechanics,49,"Installation, maintenance, and repair",38300,39200,900,2.3,3800,47880.0,High school diploma or equivalent,2
+49-3091,Bicycle repairers,49,"Installation, maintenance, and repair",12200,11500,-700,-5.7,1200,42780.0,High school diploma or equivalent,2
+49-3092,Recreational vehicle service technicians,49,"Installation, maintenance, and repair",17500,19200,1700,9.7,2200,52000.0,High school diploma or equivalent,2
+49-3093,Tire repairers and changers,49,"Installation, maintenance, and repair",112200,116000,3800,3.4,12900,37710.0,High school diploma or equivalent,2
+49-9011,Mechanical door repairers,49,"Installation, maintenance, and repair",28400,30300,1800,6.4,2100,55720.0,High school diploma or equivalent,2
+49-9012,"Control and valve installers and repairers, except mechanical door",49,"Installation, maintenance, and repair",50400,52600,2200,4.3,3600,74340.0,High school diploma or equivalent,2
+49-9021,"Heating, air conditioning, and refrigeration mechanics and installers",49,"Installation, maintenance, and repair",440900,489100,48200,10.9,40600,61010.0,Postsecondary nondegree award,4
+49-9031,Home appliance repairers,49,"Installation, maintenance, and repair",40500,41300,800,1.9,2800,50990.0,High school diploma or equivalent,2
+49-9041,Industrial machinery mechanics,49,"Installation, maintenance, and repair",446900,526600,79700,17.8,44400,64520.0,High school diploma or equivalent,2
+49-9043,"Maintenance workers, machinery",49,"Installation, maintenance, and repair",59700,58600,-1200,-1.9,4400,60850.0,High school diploma or equivalent,2
+49-9044,Millwrights,49,"Installation, maintenance, and repair",40700,41000,400,0.9,3200,65700.0,High school diploma or equivalent,2
+49-9045,"Refractory materials repairers, except brickmasons",49,"Installation, maintenance, and repair",1100,900,-200,-13.7,100,61290.0,High school diploma or equivalent,2
+49-9051,Electrical power-line installers and repairers,49,"Installation, maintenance, and repair",131900,145500,13600,10.3,10900,95320.0,High school diploma or equivalent,2
+49-9052,Telecommunications line installers and repairers,49,"Installation, maintenance, and repair",103400,99900,-3500,-3.4,8000,74330.0,High school diploma or equivalent,2
+49-9061,Camera and photographic equipment repairers,49,"Installation, maintenance, and repair",1800,1500,-300,-15.5,100,52720.0,High school diploma or equivalent,2
+49-9062,Medical equipment repairers,49,"Installation, maintenance, and repair",71800,80900,9100,12.6,8200,61660.0,Associate's degree,5
+49-9063,Musical instrument repairers and tuners,49,"Installation, maintenance, and repair",6000,6100,100,1.9,600,46420.0,High school diploma or equivalent,2
+49-9064,Watch and clock repairers,49,"Installation, maintenance, and repair",1400,1400,0,-0.3,100,67230.0,High school diploma or equivalent,2
+49-9069,"Precision instrument and equipment repairers, all other",49,"Installation, maintenance, and repair",10200,10500,300,2.5,1000,68990.0,High school diploma or equivalent,2
+49-9071,"Maintenance and repair workers, general",49,"Installation, maintenance, and repair",1621800,1690500,68600,4.2,148700,49590.0,High school diploma or equivalent,2
+49-9081,Wind turbine service technicians,49,"Installation, maintenance, and repair",11800,15300,3500,29.5,1500,64120.0,Postsecondary nondegree award,4
+49-9091,"Coin, vending, and amusement machine servicers and repairers",49,"Installation, maintenance, and repair",34700,33500,-1200,-3.4,3800,47450.0,High school diploma or equivalent,2
+49-9092,Commercial divers,49,"Installation, maintenance, and repair",4000,4200,200,4.8,400,72990.0,Postsecondary nondegree award,4
+49-9094,Locksmiths and safe repairers,49,"Installation, maintenance, and repair",18700,16500,-2200,-11.7,1200,51320.0,High school diploma or equivalent,2
+49-9095,Manufactured building and mobile home installers,49,"Installation, maintenance, and repair",3500,3700,200,5.8,300,45990.0,High school diploma or equivalent,2
+49-9096,Riggers,49,"Installation, maintenance, and repair",22500,23400,900,3.9,1700,62640.0,High school diploma or equivalent,2
+49-9097,Signal and track switch repairers,49,"Installation, maintenance, and repair",8700,8900,200,1.8,800,92460.0,High school diploma or equivalent,2
+49-9098,"Helpers--installation, maintenance, and repair workers",49,"Installation, maintenance, and repair",97100,102200,5100,5.3,13600,39630.0,High school diploma or equivalent,2
+49-9099,"Installation, maintenance, and repair workers, all other",49,"Installation, maintenance, and repair",205200,210600,5400,2.6,18300,49230.0,High school diploma or equivalent,2
+51-1011,First-line supervisors of production and operating workers,51,Production,679900,692300,12400,1.8,61000,74450.0,High school diploma or equivalent,2
+51-2011,"Aircraft structure, surfaces, rigging, and systems assemblers",51,Production,34400,32500,-1900,-5.6,3100,65380.0,High school diploma or equivalent,2
+51-2021,"Coil winders, tapers, and finishers",51,Production,12900,12400,-500,-4.0,1200,48220.0,High school diploma or equivalent,2
+51-2028,"Electrical, electronic, and electromechanical assemblers, except coil winders, tapers, and finishers",51,Production,246300,258700,12400,5.0,25900,45850.0,High school diploma or equivalent,2
+51-2031,Engine and other machine assemblers,51,Production,33500,27800,-5700,-17.0,2100,53710.0,High school diploma or equivalent,2
+51-2041,Structural metal fabricators and fitters,51,Production,52300,49000,-3200,-6.2,4800,51330.0,High school diploma or equivalent,2
+51-2051,Fiberglass laminators and fabricators,51,Production,16300,17000,800,4.6,1700,46880.0,High school diploma or equivalent,2
+51-2061,Timing device assemblers and adjusters,51,Production,200,200,0,-6.1,0,62620.0,High school diploma or equivalent,2
+51-2090,Miscellaneous assemblers and fabricators,51,Production,1403500,1418400,14900,1.1,138700,44650.0,High school diploma or equivalent,2
+51-3011,Bakers,51,Production,262400,276900,14500,5.5,36500,37160.0,No formal educational credential,1
+51-3021,Butchers and meat cutters,51,Production,138400,141700,3300,2.4,15100,40140.0,No formal educational credential,1
+51-3022,"Meat, poultry, and fish cutters and trimmers",51,Production,149800,158300,8500,5.7,17000,38300.0,No formal educational credential,1
+51-3023,Slaughterers and meat packers,51,Production,71200,72600,1500,2.0,7700,40130.0,No formal educational credential,1
+51-3091,"Food and tobacco roasting, baking, and drying machine operators and tenders",51,Production,21600,21700,100,0.4,2500,44810.0,No formal educational credential,1
+51-3092,Food batchmakers,51,Production,176800,188200,11400,6.5,23100,42290.0,High school diploma or equivalent,2
+51-3093,Food cooking machine operators and tenders,51,Production,31200,31200,-100,-0.3,3700,41590.0,High school diploma or equivalent,2
+51-3099,"Food processing workers, all other",51,Production,67400,71100,3700,5.5,7400,39680.0,No formal educational credential,1
+51-4021,"Extruding and drawing machine setters, operators, and tenders, metal and plastic",51,Production,60900,61400,400,0.7,5400,47720.0,High school diploma or equivalent,2
+51-4022,"Forging machine setters, operators, and tenders, metal and plastic",51,Production,8900,7400,-1500,-17.2,600,49030.0,High school diploma or equivalent,2
+51-4023,"Rolling machine setters, operators, and tenders, metal and plastic",51,Production,25300,23200,-2100,-8.3,1900,50140.0,High school diploma or equivalent,2
+51-4031,"Cutting, punching, and press machine setters, operators, and tenders, metal and plastic",51,Production,171000,153100,-17900,-10.5,13200,46330.0,High school diploma or equivalent,2
+51-4032,"Drilling and boring machine tool setters, operators, and tenders, metal and plastic",51,Production,4700,4200,-400,-9.5,400,49080.0,High school diploma or equivalent,2
+51-4033,"Grinding, lapping, polishing, and buffing machine tool setters, operators, and tenders, metal and plastic",51,Production,68500,61100,-7400,-10.8,4500,46550.0,High school diploma or equivalent,2
+51-4034,"Lathe and turning machine tool setters, operators, and tenders, metal and plastic",51,Production,16700,14800,-1900,-11.3,1400,50620.0,High school diploma or equivalent,2
+51-4035,"Milling and planing machine setters, operators, and tenders, metal and plastic",51,Production,12400,10800,-1600,-13.2,1000,52800.0,High school diploma or equivalent,2
+51-4041,Machinists,51,Production,288300,291200,3000,1.0,26100,58750.0,High school diploma or equivalent,2
+51-4051,Metal-refining furnace operators and tenders,51,Production,16800,16300,-500,-2.9,1400,54430.0,High school diploma or equivalent,2
+51-4052,"Pourers and casters, metal",51,Production,4600,4300,-200,-5.0,400,51810.0,High school diploma or equivalent,2
+51-4061,"Model makers, metal and plastic",51,Production,2600,2200,-500,-17.3,200,63340.0,High school diploma or equivalent,2
+51-4062,"Patternmakers, metal and plastic",51,Production,1500,1100,-300,-22.8,100,58000.0,High school diploma or equivalent,2
+51-4071,Foundry mold and coremakers,51,Production,12700,9800,-2900,-23.0,800,48110.0,High school diploma or equivalent,2
+51-4072,"Molding, coremaking, and casting machine setters, operators, and tenders, metal and plastic",51,Production,150000,144900,-5200,-3.4,13800,44350.0,High school diploma or equivalent,2
+51-4081,"Multiple machine tool setters, operators, and tenders, metal and plastic",51,Production,127100,127900,800,0.6,11600,47180.0,High school diploma or equivalent,2
+51-4111,Tool and die makers,51,Production,56700,51500,-5200,-9.2,4300,64050.0,Postsecondary nondegree award,4
+51-4121,"Welders, cutters, solderers, and brazers",51,Production,437700,448100,10300,2.4,40300,53750.0,High school diploma or equivalent,2
+51-4122,"Welding, soldering, and brazing machine setters, operators, and tenders",51,Production,32900,30000,-2900,-8.9,2500,47920.0,High school diploma or equivalent,2
+51-4191,"Heat treating equipment setters, operators, and tenders, metal and plastic",51,Production,14400,13000,-1400,-9.5,1100,48750.0,High school diploma or equivalent,2
+51-4192,"Layout workers, metal and plastic",51,Production,6200,5900,-200,-3.4,500,63870.0,High school diploma or equivalent,2
+51-4193,"Plating machine setters, operators, and tenders, metal and plastic",51,Production,33300,30100,-3200,-9.7,2500,43960.0,High school diploma or equivalent,2
+51-4194,"Tool grinders, filers, and sharpeners",51,Production,5800,5400,-400,-6.8,500,50060.0,High school diploma or equivalent,2
+51-4199,"Metal workers and plastic workers, all other",51,Production,16300,15100,-1200,-7.1,1300,45950.0,High school diploma or equivalent,2
+51-5111,Prepress technicians and workers,51,Production,24700,20900,-3800,-15.3,2100,48690.0,Postsecondary nondegree award,4
+51-5112,Printing press operators,51,Production,144000,131400,-12600,-8.7,12100,45780.0,High school diploma or equivalent,2
+51-5113,Print binding and finishing workers,51,Production,32300,26600,-5600,-17.5,2300,42290.0,High school diploma or equivalent,2
+51-6011,Laundry and dry-cleaning workers,51,Production,204900,213700,8700,4.3,28200,34890.0,No formal educational credential,1
+51-6021,"Pressers, textile, garment, and related materials",51,Production,26300,22200,-4100,-15.7,2200,35060.0,No formal educational credential,1
+51-6031,Sewing machine operators,51,Production,117200,99500,-17700,-15.1,9800,36670.0,No formal educational credential,1
+51-6041,Shoe and leather workers and repairers,51,Production,10300,9600,-700,-6.5,1000,37800.0,High school diploma or equivalent,2
+51-6042,Shoe machine operators and tenders,51,Production,4600,4200,-300,-6.9,400,35650.0,High school diploma or equivalent,2
+51-6051,"Sewers, hand",51,Production,5300,4600,-600,-12.0,600,36480.0,No formal educational credential,1
+51-6052,"Tailors, dressmakers, and custom sewers",51,Production,33200,30300,-2900,-8.8,3700,41640.0,No formal educational credential,1
+51-6061,Textile bleaching and dyeing machine operators and tenders,51,Production,5700,5000,-700,-12.5,600,38180.0,High school diploma or equivalent,2
+51-6062,"Textile cutting machine setters, operators, and tenders",51,Production,9400,8200,-1300,-13.6,900,38760.0,High school diploma or equivalent,2
+51-6063,"Textile knitting and weaving machine setters, operators, and tenders",51,Production,13900,12000,-1900,-13.7,1300,39530.0,High school diploma or equivalent,2
+51-6064,"Textile winding, twisting, and drawing out machine setters, operators, and tenders",51,Production,23500,21000,-2400,-10.3,2400,38670.0,High school diploma or equivalent,2
+51-6091,"Extruding and forming machine setters, operators, and tenders, synthetic and glass fibers",51,Production,13500,13000,-400,-3.3,1100,46350.0,High school diploma or equivalent,2
+51-6092,Fabric and apparel patternmakers,51,Production,3000,2600,-500,-15.0,200,62750.0,High school diploma or equivalent,2
+51-6093,Upholsterers,51,Production,22700,22200,-500,-2.3,1700,46340.0,High school diploma or equivalent,2
+51-6099,"Textile, apparel, and furnishings workers, all other",51,Production,14100,12200,-1900,-13.4,900,37280.0,High school diploma or equivalent,2
+51-7011,Cabinetmakers and bench carpenters,51,Production,81800,79400,-2400,-2.9,6900,46680.0,High school diploma or equivalent,2
+51-7021,Furniture finishers,51,Production,15900,15300,-600,-3.5,1500,44540.0,High school diploma or equivalent,2
+51-7031,"Model makers, wood",51,Production,700,700,0,-3.3,100,56550.0,High school diploma or equivalent,2
+51-7032,"Patternmakers, wood",51,Production,600,600,0,-2.0,100,49630.0,High school diploma or equivalent,2
+51-7041,"Sawing machine setters, operators, and tenders, wood",51,Production,41200,40800,-400,-1.0,4500,42770.0,High school diploma or equivalent,2
+51-7042,"Woodworking machine setters, operators, and tenders, except sawing",51,Production,60900,59400,-1500,-2.5,5300,43380.0,High school diploma or equivalent,2
+51-7099,"Woodworkers, all other",51,Production,15400,15100,-400,-2.3,1700,44530.0,High school diploma or equivalent,2
+51-8011,Nuclear power reactor operators,51,Production,5200,4900,-300,-5.9,400,122890.0,High school diploma or equivalent,2
+51-8012,Power distributors and dispatchers,51,Production,8600,8700,100,1.2,700,106730.0,High school diploma or equivalent,2
+51-8013,Power plant operators,51,Production,29800,28300,-1500,-5.1,2300,102040.0,High school diploma or equivalent,2
+51-8021,Stationary engineers and boiler operators,51,Production,31200,32200,1000,3.1,3200,78620.0,High school diploma or equivalent,2
+51-8031,Water and wastewater treatment plant and system operators,51,Production,131000,123500,-7500,-5.7,10000,60020.0,High school diploma or equivalent,2
+51-8091,Chemical plant and system operators,51,Production,16700,15900,-900,-5.2,1300,78120.0,High school diploma or equivalent,2
+51-8092,Gas plant operators,51,Production,18200,17100,-1100,-6.0,1400,87820.0,High school diploma or equivalent,2
+51-8093,"Petroleum pump system operators, refinery operators, and gaugers",51,Production,32900,32300,-600,-1.9,2700,96710.0,High school diploma or equivalent,2
+51-8099,"Plant and system operators, all other",51,Production,14300,14600,300,2.3,1200,62470.0,High school diploma or equivalent,2
+51-9011,Chemical equipment operators and tenders,51,Production,140800,145800,5000,3.6,13900,58040.0,High school diploma or equivalent,2
+51-9012,"Separating, filtering, clarifying, precipitating, and still machine setters, operators, and tenders",51,Production,61400,57900,-3500,-5.7,5200,51610.0,High school diploma or equivalent,2
+51-9021,"Crushing, grinding, and polishing machine setters, operators, and tenders",51,Production,26600,26100,-400,-1.7,2300,48540.0,High school diploma or equivalent,2
+51-9022,"Grinding and polishing workers, hand",51,Production,10800,8700,-2100,-19.2,700,42660.0,No formal educational credential,1
+51-9023,"Mixing and blending machine setters, operators, and tenders",51,Production,97300,91400,-5900,-6.1,7900,48990.0,High school diploma or equivalent,2
+51-9031,"Cutters and trimmers, hand",51,Production,5900,4800,-1100,-18.9,500,38020.0,No formal educational credential,1
+51-9032,"Cutting and slicing machine setters, operators, and tenders",51,Production,45900,45500,-400,-0.9,5400,46570.0,High school diploma or equivalent,2
+51-9041,"Extruding, forming, pressing, and compacting machine setters, operators, and tenders",51,Production,58300,59200,900,1.5,5200,45760.0,High school diploma or equivalent,2
+51-9051,"Furnace, kiln, oven, drier, and kettle operators and tenders",51,Production,14500,14900,400,2.6,1800,48040.0,High school diploma or equivalent,2
+51-9061,"Inspectors, testers, sorters, samplers, and weighers",51,Production,602000,617200,15200,2.5,66700,48570.0,High school diploma or equivalent,2
+51-9071,Jewelers and precious stone and metal workers,51,Production,32800,31800,-1100,-3.2,3700,52540.0,High school diploma or equivalent,2
+51-9081,Dental laboratory technicians,51,Production,34400,32300,-2000,-5.9,3600,49610.0,High school diploma or equivalent,2
+51-9082,Medical appliance technicians,51,Production,11300,11700,400,3.5,1300,48030.0,High school diploma or equivalent,2
+51-9083,Ophthalmic laboratory technicians,51,Production,18600,19000,400,2.2,2200,39460.0,High school diploma or equivalent,2
+51-9111,Packaging and filling machine operators and tenders,51,Production,377700,393300,15600,4.1,41400,43220.0,High school diploma or equivalent,2
+51-9123,"Painting, coating, and decorating workers",51,Production,8200,8300,100,1.3,700,41600.0,No formal educational credential,1
+51-9124,"Coating, painting, and spraying machine setters, operators, and tenders",51,Production,164800,168900,4100,2.5,15300,48250.0,High school diploma or equivalent,2
+51-9141,Semiconductor processing technicians,51,Production,31200,33800,2600,8.2,3400,51430.0,High school diploma or equivalent,2
+51-9151,Photographic process workers and processing machine operators,51,Production,5300,5000,-300,-5.6,600,40610.0,High school diploma or equivalent,2
+51-9161,Computer numerically controlled tool operators,51,Production,170000,154100,-15900,-9.4,12500,50690.0,High school diploma or equivalent,2
+51-9162,Computer numerically controlled tool programmers,51,Production,28600,30300,1700,5.9,2700,68120.0,Postsecondary nondegree award,4
+51-9191,Adhesive bonding machine operators and tenders,51,Production,12100,12200,200,1.3,1300,46460.0,High school diploma or equivalent,2
+51-9192,"Cleaning, washing, and metal pickling equipment operators and tenders",51,Production,16200,16800,500,3.4,1700,43530.0,High school diploma or equivalent,2
+51-9193,Cooling and freezing equipment operators and tenders,51,Production,7700,8100,500,5.9,800,41330.0,High school diploma or equivalent,2
+51-9194,Etchers and engravers,51,Production,8900,8800,-100,-0.7,800,43310.0,High school diploma or equivalent,2
+51-9195,"Molders, shapers, and casters, except metal and plastic",51,Production,43000,45500,2500,5.8,5100,46170.0,High school diploma or equivalent,2
+51-9196,"Paper goods machine setters, operators, and tenders",51,Production,96100,92600,-3500,-3.6,9000,50270.0,High school diploma or equivalent,2
+51-9197,Tire builders,51,Production,20300,20500,200,0.8,1900,57390.0,High school diploma or equivalent,2
+51-9198,Helpers--production workers,51,Production,167400,153600,-13800,-8.2,20900,39070.0,High school diploma or equivalent,2
+51-9199,"Production workers, all other",51,Production,275700,277800,2100,0.8,27300,40110.0,High school diploma or equivalent,2
+53-1041,Aircraft cargo handling supervisors,53,Transportation and material moving,9700,10600,900,9.2,900,58170.0,High school diploma or equivalent,2
+53-1047,"First-line supervisors of transportation and material moving workers, except aircraft cargo handling supervisors",53,Transportation and material moving,621500,640300,18800,3.0,54900,62890.0,High school diploma or equivalent,2
+53-2011,"Airline pilots, copilots, and flight engineers",53,Transportation and material moving,104600,113300,8700,8.3,11200,232140.0,Bachelor's degree,6
+53-2012,Commercial pilots,53,Transportation and material moving,50400,53000,2600,5.2,5200,123220.0,Postsecondary nondegree award,4
+53-2021,Air traffic controllers,53,Transportation and material moving,24000,24400,400,1.7,2100,148080.0,Associate's degree,5
+53-2022,Airfield operations specialists,53,Transportation and material moving,15300,16500,1200,7.8,1500,56850.0,High school diploma or equivalent,2
+53-2031,Flight attendants,53,Transportation and material moving,133700,145500,11800,8.8,18500,63580.0,High school diploma or equivalent,2
+53-3011,"Ambulance drivers and attendants, except emergency medical technicians",53,Transportation and material moving,14300,14100,-200,-1.3,1400,35450.0,High school diploma or equivalent,2
+53-3031,Driver/sales workers,53,Transportation and material moving,442900,478100,35200,7.9,45500,38770.0,High school diploma or equivalent,2
+53-3032,Heavy and tractor-trailer truck drivers,53,Transportation and material moving,2221200,2305000,83800,3.8,214500,58640.0,Postsecondary nondegree award,4
+53-3033,Light truck drivers,53,Transportation and material moving,1068500,1136400,67800,6.3,107200,44860.0,High school diploma or equivalent,2
+53-3051,"Bus drivers, school",53,Transportation and material moving,396800,399700,2900,0.7,56500,47920.0,High school diploma or equivalent,2
+53-3052,"Bus drivers, transit and intercity",53,Transportation and material moving,166400,173300,6900,4.1,21100,59050.0,High school diploma or equivalent,2
+53-3053,Shuttle drivers and chauffeurs,53,Transportation and material moving,251500,269400,17900,7.1,35500,37290.0,No formal educational credential,1
+53-3054,Taxi drivers,53,Transportation and material moving,204200,227700,23500,11.5,20400,42100.0,No formal educational credential,1
+53-3099,"Motor vehicle operators, all other",53,Transportation and material moving,54500,56000,1500,2.8,6900,37180.0,No formal educational credential,1
+53-4011,Locomotive engineers,53,Transportation and material moving,27400,27600,100,0.5,2000,81410.0,High school diploma or equivalent,2
+53-4013,"Rail yard engineers, dinkey operators, and hostlers",53,Transportation and material moving,3500,3600,0,0.8,300,60600.0,High school diploma or equivalent,2
+53-4022,"Railroad brake, signal, and switch operators and locomotive firers",53,Transportation and material moving,10700,10800,100,0.8,900,68840.0,High school diploma or equivalent,2
+53-4031,Railroad conductors and yardmasters,53,Transportation and material moving,38900,39200,300,0.9,3000,78000.0,High school diploma or equivalent,2
+53-4041,Subway and streetcar operators,53,Transportation and material moving,10500,10900,400,3.7,900,86380.0,High school diploma or equivalent,2
+53-4099,"Rail transportation workers, all other",53,Transportation and material moving,1100,1200,100,4.4,100,56360.0,High school diploma or equivalent,2
+53-5011,Sailors and marine oilers,53,Transportation and material moving,33000,34100,1100,3.2,3600,51520.0,No formal educational credential,1
+53-5021,"Captains, mates, and pilots of water vessels",53,Transportation and material moving,41300,42900,1700,4.0,3800,92460.0,Postsecondary nondegree award,4
+53-5022,Motorboat operators,53,Transportation and material moving,2800,2900,100,4.9,300,47520.0,Postsecondary nondegree award,4
+53-5031,Ship engineers,53,Transportation and material moving,8800,9000,200,2.7,900,109530.0,Postsecondary nondegree award,4
+53-6011,Bridge and lock tenders,53,Transportation and material moving,3100,3100,-100,-2.3,300,57700.0,High school diploma or equivalent,2
+53-6021,Parking attendants,53,Transportation and material moving,139200,142000,2800,2.0,16400,35150.0,No formal educational credential,1
+53-6031,Automotive and watercraft service attendants,53,Transportation and material moving,102400,106300,3900,3.8,12900,35670.0,No formal educational credential,1
+53-6032,Aircraft service attendants,53,Transportation and material moving,31200,32900,1700,5.6,4000,40450.0,High school diploma or equivalent,2
+53-6041,Traffic technicians,53,Transportation and material moving,8100,8400,300,4.0,900,59090.0,High school diploma or equivalent,2
+53-6051,Transportation inspectors,53,Transportation and material moving,25100,25600,600,2.2,2300,92100.0,High school diploma or equivalent,2
+53-6061,Passenger attendants,53,Transportation and material moving,27200,28900,1600,6.0,4300,37720.0,High school diploma or equivalent,2
+53-6099,"Transportation workers, all other",53,Transportation and material moving,13700,14300,500,4.0,1600,45650.0,High school diploma or equivalent,2
+53-7011,Conveyor operators and tenders,53,Transportation and material moving,29000,28200,-800,-2.6,2200,42420.0,No formal educational credential,1
+53-7021,Crane and tower operators,53,Transportation and material moving,42900,44500,1600,3.8,3500,68080.0,High school diploma or equivalent,2
+53-7031,Dredge operators,53,Transportation and material moving,1300,1300,0,0.7,100,49640.0,High school diploma or equivalent,2
+53-7041,Hoist and winch operators,53,Transportation and material moving,3200,3200,0,0.2,300,56450.0,No formal educational credential,1
+53-7051,Industrial truck and tractor operators,53,Transportation and material moving,765200,776300,11100,1.5,64700,46420.0,No formal educational credential,1
+53-7061,Cleaners of vehicles and equipment,53,Transportation and material moving,419500,435800,16300,3.9,51500,35830.0,No formal educational credential,1
+53-7062,"Laborers and freight, stock, and material movers, hand",53,Transportation and material moving,2940300,2991900,51600,1.8,340500,40240.0,No formal educational credential,1
+53-7063,Machine feeders and offbearers,53,Transportation and material moving,41800,36300,-5500,-13.1,4000,41220.0,No formal educational credential,1
+53-7064,"Packers and packagers, hand",53,Transportation and material moving,555500,528000,-27500,-5.0,61800,36280.0,No formal educational credential,1
+53-7065,Stockers and order fillers,53,Transportation and material moving,2804300,3055000,250700,8.9,430700,37330.0,No formal educational credential,1
+53-7071,Gas compressor and gas pumping station operators,53,Transportation and material moving,3500,3600,100,2.1,300,77320.0,High school diploma or equivalent,2
+53-7072,"Pump operators, except wellhead pumpers",53,Transportation and material moving,9800,10200,400,4.3,1000,61770.0,High school diploma or equivalent,2
+53-7073,Wellhead pumpers,53,Transportation and material moving,18400,18000,-400,-2.0,1700,69960.0,High school diploma or equivalent,2
+53-7081,Refuse and recyclable material collectors,53,Transportation and material moving,156400,159600,3200,2.1,15500,49690.0,No formal educational credential,1
+53-7121,"Tank car, truck, and ship loaders",53,Transportation and material moving,12800,13200,400,2.8,1300,58870.0,No formal educational credential,1
+53-7199,"Material moving workers, all other",53,Transportation and material moving,27800,28600,800,2.7,2800,41800.0,No formal educational credential,1

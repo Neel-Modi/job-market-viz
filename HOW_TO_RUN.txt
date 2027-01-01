@@ -1,0 +1,10 @@
+How to open the D3 page without WebFiles
+
+The page loads csv files, so the browser blocks it if you just double-click index.html.
+Run a small local server instead:
+
+1. Open a terminal in the JobMarketProject/d3 folder.
+2. Run: python3 -m http.server 8000
+3. Open http://localhost:8000 in a browser.
+
+D3 is included as d3/d3.min.js (v6.7.0), so no internet connection is needed.
